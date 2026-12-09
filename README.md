@@ -1,2 +1,47 @@
-# drawio-hpe
-HPE Drawio Stencils - Icons for the drawio diagram tool
+# HP & HPE server stencils for draw.io
+
+Original vector hardware elevations for diagrams.net (draw.io), made for physical rack diagrams, infrastructure documentation and cable planning.
+
+**Two matching shapes per server configuration: front and rear.** Use the front for rack placement and the rear for networking, management and power cabling.
+
+## Pilot — HP ProLiant DL380p Gen8
+
+2U, 8 SFF, four-port 1GbE FlexibleLOM, primary riser, one PSU and blank. Other bay and rear configurations are separate future entries.
+
+**Front elevation**
+
+![Front elevation](vector-sources/DL380p-Gen8-8SFF-front.svg)
+
+**Rear elevation**
+
+![Rear elevation](vector-sources/DL380p-Gen8-8SFF-rear.svg)
+
+| Model | Front | Rear | Draw.io |
+|---|---|---|---|
+| DL380p Gen8 (8 SFF) | [SVG](vector-sources/DL380p-Gen8-8SFF-front.svg) | [SVG](vector-sources/DL380p-Gen8-8SFF-rear.svg) | [Front XML](vector-sources/DL380p-Gen8-8SFF-front.xml) · [Rear XML](vector-sources/DL380p-Gen8-8SFF-rear.xml) |
+
+## Installation
+
+1. Download [HP-HPE-Library.xml](vector-hq/HP-HPE-Library.xml) using GitHub's Download raw file option.
+2. Open [diagrams.net](https://app.diagrams.net/), then **File → Open Library from → Device**.
+3. Choose the XML and drag either elevation onto the canvas. Connect cables using its connector anchors.
+4. Use individual XMLs for single shapes. Standalone SVGs can be imported as images but lack the custom anchors.
+
+Rack elevations use a common nominal 1200 × 109.09-per-U scale; non-rack equipment will use documented physical proportions.
+
+## Repository
+
+- [Combined library](vector-hq/HP-HPE-Library.xml)
+- [Vector source files](vector-sources/)
+- [Photo references](vector-sources/PHOTO-REFERENCES.md) — direct photo and SVG links side by side for both faces.
+- [Production workflow](WORKFLOW.md) — research, drawing, validation and review gates.
+
+## Scope and status
+
+The intended collection spans HP, HPE and legacy Compaq ProLiant rack servers, towers, blades and edge compute, with related chassis considered separately. Distinct drive-bay and rear I/O variants must be identified rather than assumed interchangeable. This is a single-configuration pilot; rendered visual QA, maintainer approval and live draw.io import are pending. No batch work has started.
+
+## Attribution
+
+Original vector reconstructions based on credited hardware references. This is an unofficial project and is not endorsed by HP or HPE. Product names identify hardware; source photos remain with their respective owners and are linked, not redistributed. Artwork is not a manufacturing drawing. A repository-wide license has not yet been selected.
+
+Maintained by Triston Line.
