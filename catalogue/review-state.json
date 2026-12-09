@@ -78,7 +78,8 @@
       ],
       "completion_status": "IN_PROGRESS",
       "completed_configuration_ids": [
-        "cfg-p-0181"
+        "cfg-p-0181",
+        "cfg-r-0004"
       ],
       "artwork_revision": null,
       "artwork_fingerprints": {
@@ -86,7 +87,11 @@
         "vector-sources/DL580-Gen10-48SFF-rear.svg": "83ede65a5e608847a8867ad28677226dc033b9a7",
         "vector-sources/DL580-Gen10-48SFF-front.xml": "a1406e48e50599a1ba52a240eba98512ab521b98",
         "vector-sources/DL580-Gen10-48SFF-rear.xml": "1974da91ac6ba383b214c88d6b03d487c67ab2ff",
-        "vector-hq/HP-HPE-Library.xml": "d3714d89ecbd28dbdc4ca0f0d9462d79af4aa387"
+        "vector-hq/HP-HPE-Library.xml": "7186282bd68634468a25634a67b529e4402c8dd1",
+        "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.svg": "086690d41a190aad7643848f7ca2dee2fcb47068",
+        "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.svg": "69328773bdfa35b00632d0b6ecd146076b135839",
+        "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.xml": "b35a78859d213227c5c7340a20b8e1a9704615a8",
+        "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.xml": "46e7c65b175b80c182862e903eaf4c020d3cbdc5"
       },
       "review_status": "NOT_READY",
       "reviews_completed": 0,
@@ -126,16 +131,6 @@
             "https://www.sct-systems.com/catalog/images/HPE-ProLiant-DL360-Gen11.jpg",
             "https://maychutoancau.vn/wp-content/uploads/2024/06/mat-sau-dl360-gen11.jpg",
             "https://www.hpe.com/us/en/collaterals/collateral.a50004306enw.html"
-          ]
-        },
-        {
-          "configuration_id": "cfg-r-0004",
-          "reason": "The 2400 × 1800 px front is the 48 SFF chassis. The 2400 × 1600 px rear shows four LFF bays, which HPE restricts to the 24 LFF chassis. Verify a compatible rear for the 48 SFF front or a qualifying 24 LFF front for the four-LFF rear. The listing for P07244-B21 labels its 2400 × 1800 px image as 24 LFF, but the photograph shows the vertical SFF carrier layout.",
-          "evidence_urls": [
-            "https://cdn.cs.1worldsync.com/1c/82/1c828749-e239-454f-b574-1c8db72600cf.jpg",
-            "https://www.etb-tech.com/media/catalog/category/Apollo_2400_Rear_1x24_4HDD_Zoom.jpg",
-            "https://support.hpe.com/hpesc/public/api/document/a00061191en_us",
-            "https://www.serversstorages.com/photo/ps152094567-p07244_b21_hpe_storage_server_apollo_4200_gen10_24lff_cto_svr.jpg"
           ]
         }
       ],

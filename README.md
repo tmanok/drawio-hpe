@@ -25,8 +25,9 @@ Original vector hardware elevations for diagrams.net (draw.io), made for physica
 | Model | Front | Rear | Draw.io |
 |---|---|---|---|
 | HPE ProLiant DL580 Gen10 (48 SFF) | [SVG](vector-sources/DL580-Gen10-48SFF-front.svg) | [SVG](vector-sources/DL580-Gen10-48SFF-rear.svg) | [Front XML](vector-sources/DL580-Gen10-48SFF-front.xml) · [Rear XML](vector-sources/DL580-Gen10-48SFF-rear.xml) |
+| HPE Apollo 4200 Gen10 (24 LFF + 4 LFF rear) | [SVG](vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.svg) | [SVG](vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.svg) | [Front XML](vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.xml) · [Rear XML](vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.xml) |
 
-Batch 01 is in progress with 1 of 19 queued pairs drawn. The combined library contains four shapes for two physical configurations. [Sources and QA](vector-sources/PHOTO-REFERENCES.md)
+Batch 01 is in progress with 2 of 19 queued pairs drawn. The combined library contains six shapes for three physical configurations. [Sources and QA](vector-sources/PHOTO-REFERENCES.md)
 
 ## Installation
 
@@ -47,7 +48,7 @@ Rack elevations use a common nominal 1200 × 109.09-per-U scale; non-rack equipm
 
 ## Scope and status
 
-The intended collection spans HP, HPE and legacy Compaq ProLiant rack servers, towers, blades and edge compute, with related chassis considered separately. Default drawings populate all supported drive trays, risers and power supplies. Optional expansion cards are not invented. Distinct drive-bay and rear I/O variants must be identified rather than assumed interchangeable. The exact DL380p Gen8 8 SFF pilot revision c8fd35a74580f4a5d1d46c716e5945d292fc6d55 is manually accepted. Independent rendered visual QA and live draw.io import remain pending. The DL580 Gen10 pair is a production checkpoint pending Batch 01 independent review.
+The intended collection spans HP, HPE and legacy Compaq ProLiant rack servers, towers, blades and edge compute, with related chassis considered separately. Default drawings populate all supported drive trays, risers and power supplies. Optional expansion cards are not invented. Distinct drive-bay and rear I/O variants must be identified rather than assumed interchangeable. The exact DL380p Gen8 8 SFF pilot revision c8fd35a74580f4a5d1d46c716e5945d292fc6d55 is manually accepted. Independent rendered visual QA and live draw.io import remain pending. The DL580 Gen10 and Apollo 4200 Gen10 pairs are production checkpoints pending Batch 01 independent review.
 
 ## Attribution
 
