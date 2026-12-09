@@ -79,7 +79,8 @@
       "completion_status": "IN_PROGRESS",
       "completed_configuration_ids": [
         "cfg-p-0181",
-        "cfg-r-0004"
+        "cfg-r-0004",
+        "cfg-p-0110"
       ],
       "artwork_revision": null,
       "artwork_fingerprints": {
@@ -87,11 +88,15 @@
         "vector-sources/DL580-Gen10-48SFF-rear.svg": "83ede65a5e608847a8867ad28677226dc033b9a7",
         "vector-sources/DL580-Gen10-48SFF-front.xml": "a1406e48e50599a1ba52a240eba98512ab521b98",
         "vector-sources/DL580-Gen10-48SFF-rear.xml": "1974da91ac6ba383b214c88d6b03d487c67ab2ff",
-        "vector-hq/HP-HPE-Library.xml": "7186282bd68634468a25634a67b529e4402c8dd1",
+        "vector-hq/HP-HPE-Library.xml": "f44aaa039ba3c37e517386514afd4ee1dea006f2",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.svg": "086690d41a190aad7643848f7ca2dee2fcb47068",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.svg": "69328773bdfa35b00632d0b6ecd146076b135839",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.xml": "b35a78859d213227c5c7340a20b8e1a9704615a8",
-        "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.xml": "46e7c65b175b80c182862e903eaf4c020d3cbdc5"
+        "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.xml": "46e7c65b175b80c182862e903eaf4c020d3cbdc5",
+        "vector-sources/DL340-Gen12-12LFF-front.svg": "740a0065f9702477fe229ebc2f9e3d8316f7fce1",
+        "vector-sources/DL340-Gen12-12LFF-front.xml": "669e83b710dc085edc4b9074b7a688e6c51a37bc",
+        "vector-sources/DL340-Gen12-12LFF-rear.svg": "b2523451dd887e66163fb7679ae1060cb2b4218b",
+        "vector-sources/DL340-Gen12-12LFF-rear.xml": "3863a15556213f43c8e55d50ff888185d3a62796"
       },
       "review_status": "NOT_READY",
       "reviews_completed": 0,
@@ -126,10 +131,11 @@
         },
         {
           "configuration_id": "cfg-p-0126",
-          "reason": "Checked chassis composite is 500 × 400 px with a front bezel, and the annotated rear is 811 × 553 px. A second front image is 1080 × 1080 px and also shows a bezel. Seek a matching bare front and native-resolution rear for one CTO configuration.",
+          "reason": "A 2400 × 1800 1WorldSync rear image clears the width gate at about 2050 px and shows the NS204i-u, serial module and two 800 W PSUs. Its paired 2400 × 1800 front shows a bezel over the carriers. The Techbuyer CTO chassis image is 1100 × 1100 px. Seek a qualifying un-bezeled front and confirm the selected rear riser and boot option against it.",
           "evidence_urls": [
-            "https://www.sct-systems.com/catalog/images/HPE-ProLiant-DL360-Gen11.jpg",
-            "https://maychutoancau.vn/wp-content/uploads/2024/06/mat-sau-dl360-gen11.jpg",
+            "https://cdn.cs.1worldsync.com/fa/4b/fa4ba49f-7680-443d-9ecc-fa554c0ad813.jpg",
+            "https://cdn.cs.1worldsync.com/68/9f/689fc2ce-9150-4b3a-aabc-2f2425b2174f.jpg",
+            "https://www.techbuyer.com/media/catalog/product/P/5/P52499_B21_hpe_proliant_dl360_g11_8sff_server_01_f056.jpg",
             "https://www.hpe.com/us/en/collaterals/collateral.a50004306enw.html"
           ]
         }

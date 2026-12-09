@@ -9,7 +9,7 @@ Seed 20261208. Original ProLiant data-row order followed by related catalogue or
 | Batch | Pairs | Front | Rear | Complete | Review |
 |---|---:|---:|---:|---:|---|
 | PILOT | 1 | 1 | 1 | 1 | MANUALLY_ACCEPTED |
-| Batch 01 | 19 | 19 | 19 | 2 (IN_PROGRESS) | NOT_READY (0/5) |
+| Batch 01 | 19 | 19 | 19 | 3 (IN_PROGRESS) | NOT_READY (0/5) |
 | Batch 02 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 03 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 04 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
@@ -58,13 +58,13 @@ Seed 20261208. Original ProLiant data-row order followed by related catalogue or
 
 ## Batch 01 checkpoint, December 9, 2026
 
-Completed pair: `cfg-p-0181`, DL580 Gen10 48 SFF. The two elevations passed rendered comparison and export validation. Live draw.io library import passed. All four shapes rendered in the sidebar. Completed pair: `cfg-r-0004`, Apollo 4200 Gen10 24 LFF + 4 LFF rear. Both faces passed rendered visual comparison and export validation. Live draw.io import is pending for this pair. Seventeen assigned candidates remain. Resume Batch 01 before selecting Batch 02.
+Completed pair: `cfg-p-0181`, DL580 Gen10 48 SFF. The two elevations passed rendered comparison and export validation. Live draw.io library import passed. All four shapes rendered in the sidebar. Completed pair: `cfg-r-0004`, Apollo 4200 Gen10 24 LFF + 4 LFF rear. Both faces passed rendered visual comparison and export validation. Live draw.io import is pending for this pair. Completed pair: `cfg-p-0110`, DL340 Gen12 12 LFF. Both elevations passed rendered comparison and SVG/XML validation. Live draw.io import pending. Sixteen assigned candidates remain. Resume Batch 01 before selecting Batch 02.
 
 | Candidate | Evidence gap |
 |---|---|
 | DL385p Gen8 8 SFF | Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. [Source 1](https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg) · [Source 2](https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg) · [Source 3](https://support.hpe.com/hpesc/public/api/document/c03351259#page=6) |
 | ML30 Gen9 | The checked front/rear composite is 502 × 508 px total and the front bezel hides the carriers. Seek matched, bezel-off 4 LFF or 8 SFF imagery and a rear photo with a compatible PSU option. [Source 1](https://cdn.shopify.com/s/files/1/0065/1906/2613/files/ML30_gen9_front-back.jpg?v=1587750570) · [Source 2](https://www.hpe.com/psnow/doc/c04834991.html) |
-| DL360 Gen11 | Checked chassis composite is 500 × 400 px with a front bezel, and the annotated rear is 811 × 553 px. A second front image is 1080 × 1080 px and also shows a bezel. Seek a matching bare front and native-resolution rear for one CTO configuration. [Source 1](https://www.sct-systems.com/catalog/images/HPE-ProLiant-DL360-Gen11.jpg) · [Source 2](https://maychutoancau.vn/wp-content/uploads/2024/06/mat-sau-dl360-gen11.jpg) · [Source 3](https://www.hpe.com/us/en/collaterals/collateral.a50004306enw.html) |
+| DL360 Gen11 | A 2400 × 1800 1WorldSync rear image clears the width gate at about 2050 px and shows the NS204i-u, serial module and two 800 W PSUs. Its paired 2400 × 1800 front shows a bezel over the carriers. The Techbuyer CTO chassis image is 1100 × 1100 px. Seek a qualifying un-bezeled front and confirm the selected rear riser and boot option against it. [Rear photo](https://cdn.cs.1worldsync.com/68/9f/689fc2ce-9150-4b3a-aabc-2f2425b2174f.jpg) · [Bezeled front](https://cdn.cs.1worldsync.com/fa/4b/fa4ba49f-7680-443d-9ecc-fa554c0ad813.jpg) · [Techbuyer photo](https://www.techbuyer.com/media/catalog/product/P/5/P52499_B21_hpe_proliant_dl360_g11_8sff_server_01_f056.jpg) |
 
 ## Batch 02
 
