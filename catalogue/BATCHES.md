@@ -100,6 +100,16 @@ The following evidence covers all 16 unfinished configurations on December 9, 20
 | cfg-p-0126 | DL360 Gen11 | Rear clears the width gate. Need a compatible exposed front and carrier detail for the chosen configuration. | [Rear](https://cdn.cs.1worldsync.com/68/9f/689fc2ce-9150-4b3a-aabc-2f2425b2174f.jpg) |
 | cfg-p-0010 | BL25p G1 | Matched 3648 × 2736 px originals show the Azuremyst blade. Both faces exceed 1600 px across. The front is viewed from above and the oblique rear shows the midplane connectors. Confirm installed carrier detail and orthographic connector placement before drawing. | [Front](https://upload.wikimedia.org/wikipedia/commons/4/45/Azuremyst_EU_retired_WoW_server_blade_%286846111093%29.jpg) / [Rear](https://upload.wikimedia.org/wikipedia/commons/d/d9/Azuremyst_EU_retired_WoW_server_blade_%286846114425%29.jpg) |
 
+### Configurations ready for drawing after source verification
+
+These three Batch 01 configurations have verified references. Each still needs both elevations and rendered QA. The earlier rows preserve the original search history.
+
+| Configuration | Evidence for production |
+|---|---|
+| BL25p G1 | Both 3648 × 2736 originals exceed 1600 px across the blade. HP user guide 377853-001 pp. 8 to 10 shows LED detail, both populated carriers and a straight-on rear. Use the left power and right signal connector positions from p. 10. [Front](https://upload.wikimedia.org/wikipedia/commons/4/45/Azuremyst_EU_retired_WoW_server_blade_%286846111093%29.jpg) · [Rear](https://upload.wikimedia.org/wikipedia/commons/d/d9/Azuremyst_EU_retired_WoW_server_blade_%286846114425%29.jpg) · [Front drawing](https://www.somanuals.com/html/9/HP-Hewlett-Packard-Server-BL25P-User-Manual.html#9_0) · [Rear drawing](https://www.somanuals.com/html/9/HP-Hewlett-Packard-Server-BL25P-User-Manual.html#10_0) |
+| DL360 Gen11 20 EDSFF | QuickSpecs p. 4 embeds an 1800 × 562 populated EDSFF front. The face spans about 1615 px. HPE identifies the standard rear and the two x8 OCP interfaces for this variant on p. 7. The 2400 × 1800 rear photo shows both PSUs. Use two processors for the secondary riser. Omit the optional SID on this variant. The separate 8 SFF front still needs a larger source. [Populated front](https://support.hpe.com/hpesc/public/api/document/a50004306enw#page=4) · [Rear](https://cdn.cs.1worldsync.com/68/9f/689fc2ce-9150-4b3a-aabc-2f2425b2174f.jpg) · [Rear options](https://support.hpe.com/hpesc/public/api/document/a50004306enw#page=7) · [Carrier diagram](https://support.hpe.com/hpesc/public/docDisplay?docId=sd00002445en_us&page=GUID-DF7F784E-21F4-41F4-B95E-546AD74A66F5.html) |
+| ML30 Gen9 4 LFF | Matched bezel-off front and rear exceed 1600 px across the face. Detached carriers and power supply detail are documented in the batch handoff. [Front](https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4938.jpg) · [Rear](https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4949.jpg) · [Carriers](https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4939.jpg) · [PSU](https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4952.jpg) · [QuickSpecs](https://www.hpe.com/psnow/doc/c04834991.html) |
+
 ## Batch 02
 
 | ID | Candidate | Family | Form factor |
