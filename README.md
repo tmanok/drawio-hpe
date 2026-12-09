@@ -39,10 +39,19 @@ Rack elevations use a common nominal 1200 × 109.09-per-U scale; non-rack equipm
 
 ## Scope and status
 
-The intended collection spans HP, HPE and legacy Compaq ProLiant rack servers, towers, blades and edge compute, with related chassis considered separately. Default drawings populate all supported drive trays, risers and power supplies. Optional expansion cards are not invented. Distinct drive-bay and rear I/O variants must be identified rather than assumed interchangeable. This is a single-configuration pilot; rendered visual QA, maintainer approval and live draw.io import are pending. Daily batch expansion is authorized; the pilot is the only completed drawing pair at setup.
+The intended collection spans HP, HPE and legacy Compaq ProLiant rack servers, towers, blades and edge compute, with related chassis considered separately. Default drawings populate all supported drive trays, risers and power supplies. Optional expansion cards are not invented. Distinct drive-bay and rear I/O variants must be identified rather than assumed interchangeable. The exact DL380p Gen8 8 SFF pilot revision c8fd35a74580f4a5d1d46c716e5945d292fc6d55 is manually accepted. Independent rendered visual QA and live draw.io import remain pending. It is the only completed drawing pair.
 
 ## Attribution
 
 Original vector reconstructions based on credited hardware references. This is an unofficial project and is not endorsed by HP or HPE. Product names identify hardware; source photos remain with their respective owners and are linked, not redistributed. Artwork is not a manufacturing drawing. A repository-wide license has not yet been selected.
 
 Maintained by Triston Line.
+
+## Catalogue and batch state
+
+- [Catalogue documentation](catalogue/README.md)
+- [Working configuration catalogue](catalogue/configurations.csv)
+- [Batch queue](catalogue/BATCHES.md): 402 provisional candidates in 22 batches.
+- [Review ledger](catalogue/review-state.json) and [review protocol](catalogue/reviews/README.md)
+
+Production resumes verified checkpoints before advancing; review gates and corrections take precedence. [Editable runbook](https://docs.google.com/document/d/1HN4GBzv3ZuT0Ck8Oc2kLjt2zngZciEyR4UBuNbVvT1k/edit) coordinates both tasks.

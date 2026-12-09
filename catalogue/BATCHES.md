@@ -1,0 +1,545 @@
+# Batch queue: Initial assignments
+
+Maintainer: Triston Line. Original catalogue: December 8, 2026. Bootstrap: December 9, 2026.
+
+402 provisional research-first production candidates in 22 batches; 804 planned elevations. These are not independently confirmed distinct physical configurations. 20 candidates on research hold, 2 source-asserted CPU aliases excluded pending confirmation. The accepted pilot is excluded from new production.
+
+Seed 20261208. Original ProLiant data-row order followed by related catalogue order, filter PENDING, Fisher-Yates descending shuffle using unsigned 32-bit LCG state = (1664525 * state + 1013904223) mod 2^32, random = state / 2^32. Assign shuffled index modulo 22 to Batch 01 through Batch 22. Never rebuild or reshuffle; append verified variants to future batches. Record scope changes and reconcile ledger, summary and runbook.
+
+| Batch | Pairs | Front | Rear | Complete | Review |
+|---|---:|---:|---:|---:|---|
+| PILOT | 1 | 1 | 1 | 1 | MANUALLY_ACCEPTED |
+| Batch 01 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
+| Batch 02 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
+| Batch 03 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
+| Batch 04 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
+| Batch 05 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
+| Batch 06 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
+| Batch 07 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 08 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 09 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 10 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 11 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 12 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 13 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 14 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 15 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 16 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 17 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 18 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 19 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 20 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 21 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+| Batch 22 | 18 | 18 | 18 | 0 | NOT_READY (0/5) |
+
+## Batch 01
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0265 | ML330 G3 | ML | Tower / convertible rack |
+| cfg-p-0168 | DL560 G1 | DL | Rack |
+| cfg-p-0344 | SL165z G7 | SL | Multi-node / dense rack |
+| cfg-p-0164 | DL385p Gen8 | DL | Rack |
+| cfg-p-0273 | ML350 G4p | ML | Tower / convertible rack |
+| cfg-p-0305 | m350 | Moonshot | Cartridge / microserver |
+| cfg-p-0187 | DL585 G7 | DL | Rack |
+| cfg-p-0370 | XL260a Gen9 | XL | Multi-node / dense rack |
+| cfg-p-0166 | DL525 Gen13 | DL | Rack |
+| cfg-r-0004 | Apollo 4200 Gen10 | Apollo / Compute | Rack / HPC |
+| cfg-p-0233 | ML30 Gen9 | ML | Tower / convertible rack |
+| cfg-r-0008 | Apollo sx40 | Apollo / Compute | Rack / HPC |
+| cfg-p-0064 | DL120 Gen9 | DL | Rack |
+| cfg-p-0037 | BL620c G7 | BL | Blade |
+| cfg-p-0288 | ML370 G6 | ML | Tower / convertible rack |
+| cfg-p-0181 | DL580 Gen10 | DL | Rack |
+| cfg-p-0110 | DL340 Gen12 | DL | Rack |
+| cfg-p-0126 | DL360 Gen11 | DL | Rack |
+| cfg-p-0010 | BL25p G1 | BL | Blade |
+
+## Batch 02
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0248 | ML115 G5 | ML | Tower / convertible rack |
+| cfg-p-0141 | DL380 G6 | DL | Rack |
+| cfg-p-0360 | XL170r Gen9 | XL | Multi-node / dense rack |
+| cfg-p-0007 | BL20p G2 | BL | Blade |
+| cfg-p-0324 | 1600 | Numeric | Legacy tower / rack |
+| cfg-p-0213 | DX910 1U | DX | Edge blade |
+| cfg-p-0021 | BL460c G5 | BL | Blade |
+| cfg-p-0041 | BL680c G7 | BL | Blade |
+| cfg-p-0081 | DL165 G6 | DL | Rack |
+| cfg-p-0298 | MicroServer Gen10 Plus | MicroServer | Microserver |
+| cfg-p-0176 | DL580 G4 | DL | Rack |
+| cfg-p-0085 | DL180 G5 | DL | Rack |
+| cfg-p-0306 | m400 | Moonshot | Cartridge / microserver |
+| cfg-p-0051 | DL2x170h G6 | DL | Multi-node / dense rack |
+| cfg-p-0219 | EL8000s | EL | Edge compute |
+| cfg-p-0242 | ML110 G6 | ML | Tower / convertible rack |
+| cfg-p-0323 | 1500 | Numeric | Legacy tower / rack |
+| cfg-p-0361 | XL170r Gen10 | XL | Multi-node / dense rack |
+| cfg-p-0365 | XL220n Gen10 Plus | XL | Multi-node / dense rack |
+
+## Batch 03
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0167 | DL540 Gen12 | DL | Rack |
+| cfg-p-0054 | DL20 Gen10 | DL | Rack |
+| cfg-p-0267 | ML330 G6 | ML | Tower / convertible rack |
+| cfg-p-0157 | DL385 G6 | DL | Rack |
+| cfg-p-0034 | BL490c G7 | BL | Blade |
+| cfg-p-0317 | 400 | Numeric | Legacy tower / rack |
+| cfg-p-0022 | BL460c G6 | BL | Blade |
+| cfg-r-0029 | Moonshot 1500 chassis | Modular | Enclosure / chassis |
+| cfg-p-0058 | DL80 Gen9 | DL | Rack |
+| cfg-p-0089 | DL180se G6 | DL | Rack |
+| cfg-p-0171 | DL560 Gen10 | DL | Rack |
+| cfg-p-0009 | BL20p G4 | BL | Blade |
+| cfg-p-0134 | DL365 Gen13 | DL | Rack |
+| cfg-p-0223 | e910 1U | Edgeline | Edge blade |
+| cfg-p-0042 | BL685c G1 | BL | Blade |
+| cfg-p-0172 | DL560 Gen11 | DL | Rack |
+| cfg-p-0190 | DL740 G1 | DL | Rack |
+| cfg-p-0244 | ML110 Gen9 | ML | Tower / convertible rack |
+| cfg-r-0022 | Apollo r2200 Gen10 chassis | Modular | Enclosure / chassis |
+
+## Batch 04
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-r-0017 | Edgeline EL8000t | Edgeline | Edge system / chassis |
+| cfg-p-0079 | DL165 G5 | DL | Rack |
+| cfg-p-0335 | 6500 | Numeric | Legacy tower / rack |
+| cfg-p-0311 | m710p | Moonshot | Cartridge / microserver |
+| cfg-r-0032 | s6500 chassis | Modular | Enclosure / chassis |
+| cfg-p-0239 | ML110 G3 | ML | Tower / convertible rack |
+| cfg-p-0140 | DL380 G5 | DL | Rack |
+| cfg-p-0294 | ML570 G4 | ML | Tower / convertible rack |
+| cfg-p-0308 | m700 | Moonshot | Cartridge / microserver |
+| cfg-p-0352 | SL390s G7 | SL | Multi-node / dense rack |
+| cfg-p-0144 | DL380 Gen10 | DL | Rack |
+| cfg-p-0320 | 850R | Numeric | Rack |
+| cfg-p-0379 | XL645d Gen10 Plus | XL | Multi-node / dense rack |
+| cfg-p-0192 | DL760 G2 | DL | Rack |
+| cfg-p-0132 | DL365 Gen10 Plus | DL | Rack |
+| cfg-p-0354 | SL4545 G7 | SL | Multi-node / dense rack |
+| cfg-p-0153 | DL385 G1 | DL | Rack |
+| cfg-p-0270 | ML350 G2 | ML | Tower / convertible rack |
+| cfg-p-0238 | ML110 G2 | ML | Tower / convertible rack |
+
+## Batch 05
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0086 | DL180 G6 | DL | Rack |
+| cfg-p-0246 | ML110 Gen11 | ML | Tower / convertible rack |
+| cfg-p-0052 | DL4x170h G6 | DL | Multi-node / dense rack |
+| cfg-p-0139 | DL380 G4 | DL | Rack |
+| cfg-p-0261 | ML310e Gen8 | ML | Tower / convertible rack |
+| cfg-p-0130 | DL365 G1 | DL | Rack |
+| cfg-p-0381 | XL730f Gen9 | XL | Multi-node / dense rack |
+| cfg-p-0083 | DL170e G6 | DL | Multi-node / dense rack |
+| cfg-p-0263 | ML330 G1 | ML | Tower / convertible rack |
+| cfg-p-0240 | ML110 G4 | ML | Tower / convertible rack |
+| cfg-p-0234 | ML30 Gen10 | ML | Tower / convertible rack |
+| cfg-p-0252 | ML150 G5 | ML | Tower / convertible rack |
+| cfg-p-0314 | m750 | Moonshot | Cartridge / microserver |
+| cfg-r-0028 | DX8000 chassis | Modular | Enclosure / chassis |
+| cfg-p-0162 | DL385 Gen11 | DL | Rack |
+| cfg-p-0245 | ML110 Gen10 | ML | Tower / convertible rack |
+| cfg-p-0074 | DL160 G6 | DL | Rack |
+| cfg-p-0271 | ML350 G3 | ML | Tower / convertible rack |
+| cfg-p-0053 | DL20 Gen9 | DL | Rack |
+
+## Batch 06
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0243 | ML110 G7 | ML | Tower / convertible rack |
+| cfg-p-0143 | DL380 Gen9 | DL | Rack |
+| cfg-p-0029 | BL465c G6 | BL | Blade |
+| cfg-p-0011 | BL25p G2 | BL | Blade |
+| cfg-p-0231 | ML10 Gen9 | ML | Tower / convertible rack |
+| cfg-p-0057 | DL60 Gen9 | DL | Rack |
+| cfg-p-0230 | ML10 | ML | Tower / convertible rack |
+| cfg-r-0041 | Synergy 660 Gen10 | Synergy | Blade / compute module |
+| cfg-p-0222 | Thin Micro TM200 | Edge | Compact / edge |
+| cfg-p-0375 | XL420 Gen10 | XL | Multi-node / dense rack |
+| cfg-p-0109 | DL325 Gen13 | DL | Rack |
+| cfg-p-0012 | BL30p G1 | BL | Blade |
+| cfg-p-0284 | ML370 G2 | ML | Tower / convertible rack |
+| cfg-p-0019 | BL420c Gen8 | BL | Blade |
+| cfg-p-0016 | BL45p G2 | BL | Blade |
+| cfg-p-0069 | DL145 G2 | DL | Rack |
+| cfg-p-0004 | BL10e | BL | Blade |
+| cfg-p-0146 | DL380 Gen11 | DL | Rack |
+| cfg-p-0228 | e920d 2U | Edgeline | Edge blade |
+
+## Batch 07
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0331 | 5000 | Numeric | Legacy tower / rack |
+| cfg-p-0353 | SL4540 Gen8 | SL | Multi-node / dense rack |
+| cfg-p-0008 | BL20p G3 | BL | Blade |
+| cfg-p-0369 | XL250a Gen9 | XL | Multi-node / dense rack |
+| cfg-p-0113 | DL345 Gen12 | DL | Rack |
+| cfg-p-0195 | DL980 G7 | DL | Rack |
+| cfg-p-0345 | SL170s G6 | SL | Multi-node / dense rack |
+| cfg-p-0006 | BL20p G1 | BL | Blade |
+| cfg-p-0118 | DL360 G4 | DL | Rack |
+| cfg-p-0065 | DL140 G1 | DL | Rack |
+| cfg-r-0009 | Compute XD690 | Apollo / Compute | Rack / HPC |
+| cfg-p-0120 | DL360 G5 | DL | Rack |
+| cfg-p-0018 | BL280c G6 | BL | Blade |
+| cfg-p-0347 | SL210t Gen8 | SL | Multi-node / dense rack |
+| cfg-p-0070 | DL145 G3 | DL | Rack |
+| cfg-p-0255 | ML310 G1 | ML | Tower / convertible rack |
+| cfg-p-0033 | BL490c G6 | BL | Blade |
+| cfg-p-0280 | ML350e Gen8 | ML | Tower / convertible rack |
+
+## Batch 08
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0260 | ML310 G5p | ML | Tower / convertible rack |
+| cfg-p-0193 | DL785 G5 | DL | Rack |
+| cfg-p-0174 | DL580 G2 | DL | Rack |
+| cfg-p-0080 | DL165 G5p | DL | Rack |
+| cfg-p-0072 | DL160 G5 | DL | Rack |
+| cfg-p-0296 | MicroServer Gen8 | MicroServer | Microserver |
+| cfg-p-0084 | DL170h G6 | DL | Multi-node / dense rack |
+| cfg-p-0194 | DL785 G6 | DL | Rack |
+| cfg-p-0035 | BL495c G5 | BL | Blade |
+| cfg-p-0075 | DL160 Gen8 | DL | Rack |
+| cfg-p-0315 | m800 | Moonshot | Cartridge / microserver |
+| cfg-p-0088 | DL180 Gen10 | DL | Rack |
+| cfg-p-0363 | XL190r Gen10 | XL | Multi-node / dense rack |
+| cfg-p-0217 | EL220 Gen12 | EL | Edge compute |
+| cfg-p-0161 | DL385 Gen10 Plus v2 | DL | Rack |
+| cfg-p-0125 | DL360 Gen10 Plus | DL | Rack |
+| cfg-p-0227 | e920 1U | Edgeline | Edge blade |
+| cfg-p-0274 | ML350 G5 | ML | Tower / convertible rack |
+
+## Batch 09
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0250 | ML150 G2 | ML | Tower / convertible rack |
+| cfg-p-0313 | m710x-L | Moonshot | Cartridge / microserver |
+| cfg-p-0310 | m710 | Moonshot | Cartridge / microserver |
+| cfg-r-0027 | DX2000 chassis | Modular | Enclosure / chassis |
+| cfg-r-0005 | Apollo 4510 Gen10 | Apollo / Compute | Rack / HPC |
+| cfg-r-0034 | Synergy 12000 Frame | Modular | Enclosure / chassis |
+| cfg-p-0254 | ML150 Gen9 | ML | Tower / convertible rack |
+| cfg-p-0350 | SL270s Gen8 | SL | Multi-node / dense rack |
+| cfg-p-0047 | CL830 | CL | Cluster / modular |
+| cfg-p-0014 | BL40p G1 | BL | Blade |
+| cfg-p-0290 | ML530 G2 | ML | Tower / convertible rack |
+| cfg-p-0232 | ML10 v2 | ML | Tower / convertible rack |
+| cfg-p-0038 | BL660c Gen8 | BL | Blade |
+| cfg-p-0318 | 600 | Numeric | Legacy tower / rack |
+| cfg-p-0286 | ML370 G4 | ML | Tower / convertible rack |
+| cfg-p-0358 | XD685 | XD | HPC / AI rack |
+| cfg-p-0101 | DL320e Gen8 | DL | Rack |
+| cfg-p-0163 | DL385 Gen13 | DL | Rack |
+
+## Batch 10
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0178 | DL580 G7 | DL | Rack |
+| cfg-p-0326 | 2000 | Numeric | Legacy tower / rack |
+| cfg-p-0376 | XL420 Gen10 Plus | XL | Multi-node / dense rack |
+| cfg-p-0214 | DX910 2U | DX | Edge blade |
+| cfg-p-0170 | DL560 Gen9 | DL | Rack |
+| cfg-p-0259 | ML310 G5 | ML | Tower / convertible rack |
+| cfg-p-0135 | DL370 G6 | DL | Rack |
+| cfg-p-0383 | XL750f Gen9 | XL | Multi-node / dense rack |
+| cfg-r-0040 | Synergy 660 Gen9 | Synergy | Blade / compute module |
+| cfg-p-0333 | 6000 | Numeric | Legacy tower / rack |
+| cfg-p-0173 | DL580 G1 | DL | Rack |
+| cfg-r-0031 | s4500 chassis | Modular | Enclosure / chassis |
+| cfg-p-0003 | BL2x220c G7 | BL | Blade |
+| cfg-p-0108 | DL325 Gen12 | DL | Rack |
+| cfg-p-0300 | MicroServer Gen11 | MicroServer | Microserver |
+| cfg-p-0131 | DL365 G5 | DL | Rack |
+| cfg-p-0150 | DL380e Gen8 | DL | Rack |
+| cfg-p-0087 | DL180 Gen9 | DL | Rack |
+
+## Batch 11
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0374 | XL420 Gen9 | XL | Multi-node / dense rack |
+| cfg-p-0188 | DL585a Gen13 | DL | Rack |
+| cfg-p-0100 | DL320 Gen12 SP | DL | Rack |
+| cfg-p-0372 | XL270d Gen10 | XL | Multi-node / dense rack |
+| cfg-p-0366 | XL225n Gen10 Plus | XL | Multi-node / dense rack |
+| cfg-p-0103 | DL320s | DL | Rack |
+| cfg-r-0036 | Synergy 480 Gen9 | Synergy | Blade / compute module |
+| cfg-p-0091 | DL320 G1 | DL | Rack |
+| cfg-p-0183 | DL585 G1 | DL | Rack |
+| cfg-p-0256 | ML310 G2 | ML | Tower / convertible rack |
+| cfg-p-0063 | DL120 G7 | DL | Rack |
+| cfg-p-0169 | DL560 Gen8 | DL | Rack |
+| cfg-p-0129 | DL360p Gen8 | DL | Rack |
+| cfg-p-0002 | BL2x220c G6 | BL | Blade |
+| cfg-p-0292 | ML570 G2 | ML | Tower / convertible rack |
+| cfg-p-0225 | e910f | Edgeline | Edge blade |
+| cfg-r-0015 | Edgeline EL4000 | Edgeline | Edge system / chassis |
+| cfg-r-0020 | Apollo k6000 chassis | Modular | Enclosure / chassis |
+
+## Batch 12
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0189 | DL590/64 | DL | Rack |
+| cfg-p-0138 | DL380 G3 | DL | Rack |
+| cfg-p-0067 | DL140 G3 | DL | Rack |
+| cfg-p-0099 | DL320 Gen12 | DL | Rack |
+| cfg-p-0071 | DL145 Gen11 | DL | Rack |
+| cfg-p-0115 | DL360 G1 | DL | Rack |
+| cfg-p-0321 | 1000 | Numeric | Legacy tower / rack |
+| cfg-p-0380 | XL675d Gen10 Plus | XL | Multi-node / dense rack |
+| cfg-p-0111 | DL345 Gen10 Plus | DL | Rack |
+| cfg-p-0253 | ML150 G6 | ML | Tower / convertible rack |
+| cfg-p-0005 | BL10e G2 | BL | Blade |
+| cfg-p-0226 | e910t 2U | Edgeline | Edge blade |
+| cfg-p-0382 | XL740f Gen9 | XL | Multi-node / dense rack |
+| cfg-p-0175 | DL580 G3 | DL | Rack |
+| cfg-p-0364 | XL220a Gen8 v2 | XL | Multi-node / dense rack |
+| cfg-p-0249 | ML150 G1 | ML | Tower / convertible rack |
+| cfg-p-0112 | DL345 Gen11 | DL | Rack |
+| cfg-p-0023 | BL460c G7 | BL | Blade |
+
+## Batch 13
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0032 | BL480c G1 | BL | Blade |
+| cfg-p-0179 | DL580 Gen8 | DL | Rack |
+| cfg-p-0030 | BL465c G7 | BL | Blade |
+| cfg-p-0322 | 1200 | Numeric | Legacy tower / rack |
+| cfg-r-0007 | Apollo pc40 | Apollo / Compute | Rack / HPC |
+| cfg-p-0309 | m700p | Moonshot | Cartridge / microserver |
+| cfg-r-0010 | Compute XD700 | Apollo / Compute | Rack / HPC |
+| cfg-p-0020 | BL460c G1 | BL | Blade |
+| cfg-r-0042 | Synergy 660 Gen10 Plus | Synergy | Blade / compute module |
+| cfg-p-0090 | DL185 G5 | DL | Rack |
+| cfg-r-0016 | Edgeline EL8000 | Edgeline | Edge system / chassis |
+| cfg-p-0147 | DL380 Gen12 | DL | Rack |
+| cfg-r-0019 | Apollo 6000 chassis | Modular | Enclosure / chassis |
+| cfg-p-0068 | DL145 G1 | DL | Rack |
+| cfg-p-0097 | DL320 G6 | DL | Rack |
+| cfg-p-0061 | DL120 G5 | DL | Rack |
+| cfg-p-0289 | ML530 G1 | ML | Tower / convertible rack |
+| cfg-p-0334 | 6400R | Numeric | Rack |
+
+## Batch 14
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0121 | DL360 G6 | DL | Rack |
+| cfg-p-0220 | EL9000 | EL | Edge compute |
+| cfg-p-0283 | ML370 G1 | ML | Tower / convertible rack |
+| cfg-p-0224 | e910 2U | Edgeline | Edge blade |
+| cfg-r-0035 | z6000 G6 chassis | Modular | Enclosure / chassis |
+| cfg-p-0145 | DL380 Gen10 Plus | DL | Rack |
+| cfg-p-0158 | DL385 G7 | DL | Rack |
+| cfg-p-0221 | EC200a | Edge | Compact / edge |
+| cfg-p-0013 | BL35p G1 | BL | Blade |
+| cfg-p-0277 | ML350 Gen10 | ML | Tower / convertible rack |
+| cfg-p-0373 | XL290n Gen10 Plus | XL | Multi-node / dense rack |
+| cfg-p-0059 | DL110 Gen10 Plus | DL | Rack |
+| cfg-r-0026 | c7000 | Modular | Enclosure / chassis |
+| cfg-p-0039 | BL660c Gen9 | BL | Blade |
+| cfg-p-0349 | SL250s Gen8 | SL | Multi-node / dense rack |
+| cfg-p-0040 | BL680c G5 | BL | Blade |
+| cfg-p-0148 | DL380a Gen11 | DL | Rack |
+| cfg-p-0137 | DL380 G2 | DL | Rack |
+
+## Batch 15
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-r-0023 | BL e-Class enclosure | Modular | Enclosure / chassis |
+| cfg-p-0362 | XL190r Gen9 | XL | Multi-node / dense rack |
+| cfg-p-0045 | BL685c G7 | BL | Blade |
+| cfg-p-0093 | DL320 G3 | DL | Rack |
+| cfg-p-0117 | DL360 G3 | DL | Rack |
+| cfg-p-0330 | 4500 | Numeric | Legacy tower / rack |
+| cfg-p-0278 | ML350 Gen11 | ML | Tower / convertible rack |
+| cfg-p-0076 | DL160 Gen9 | DL | Rack |
+| cfg-r-0012 | Edgeline EL20 | Edgeline | Edge system / chassis |
+| cfg-p-0165 | DL394 Gen12 | DL | Rack |
+| cfg-p-0359 | XD685 Air | XD | HPC / AI rack |
+| cfg-r-0033 | SL6500 chassis | Modular | Enclosure / chassis |
+| cfg-r-0038 | Synergy 480 Gen10 Plus | Synergy | Blade / compute module |
+| cfg-p-0116 | DL360 G2 | DL | Rack |
+| cfg-p-0024 | BL460c Gen8 | BL | Blade |
+| cfg-p-0325 | 1850R | Numeric | Rack |
+| cfg-r-0003 | Apollo 4200 Gen9 | Apollo / Compute | Rack / HPC |
+| cfg-p-0299 | MicroServer Gen10 Plus v2 | MicroServer | Microserver |
+
+## Batch 16
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0043 | BL685c G5 | BL | Blade |
+| cfg-p-0312 | m710x | Moonshot | Cartridge / microserver |
+| cfg-p-0327 | 2500 | Numeric | Legacy tower / rack |
+| cfg-p-0367 | XL230a Gen9 | XL | Multi-node / dense rack |
+| cfg-p-0124 | DL360 Gen10 | DL | Rack |
+| cfg-p-0343 | SL165z G6 | SL | Multi-node / dense rack |
+| cfg-p-0094 | DL320 G4 | DL | Rack |
+| cfg-p-0036 | BL495c G6 | BL | Blade |
+| cfg-p-0026 | BL460c Gen10 | BL | Blade |
+| cfg-p-0095 | DL320 G5 | DL | Rack |
+| cfg-p-0257 | ML310 G3 | ML | Tower / convertible rack |
+| cfg-p-0268 | ML330e G1 | ML | Tower / convertible rack |
+| cfg-p-0185 | DL585 G5 | DL | Rack |
+| cfg-p-0295 | ML750 G1 | ML | Tower / convertible rack |
+| cfg-p-0180 | DL580 Gen9 | DL | Rack |
+| cfg-p-0184 | DL585 G2 | DL | Rack |
+| cfg-p-0332 | 5500 | Numeric | Legacy tower / rack |
+| cfg-p-0133 | DL365 Gen11 | DL | Rack |
+
+## Batch 17
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0114 | DL345 Gen13 | DL | Rack |
+| cfg-p-0149 | DL380a Gen12 | DL | Rack |
+| cfg-p-0156 | DL385 G5p | DL | Rack |
+| cfg-r-0024 | BL p-Class enclosure | Modular | Enclosure / chassis |
+| cfg-p-0060 | DL110 Gen11 | DL | Rack |
+| cfg-p-0015 | BL45p G1 | BL | Blade |
+| cfg-p-0346 | SL170z G6 | SL | Multi-node / dense rack |
+| cfg-p-0050 | CL1850R | CL | Cluster / modular |
+| cfg-p-0106 | DL325 Gen10 Plus v2 | DL | Rack |
+| cfg-p-0056 | DL20 Gen11 | DL | Rack |
+| cfg-p-0001 | BL2x220c G5 | BL | Blade |
+| cfg-p-0025 | BL460c Gen9 | BL | Blade |
+| cfg-r-0021 | Apollo r2000 chassis | Modular | Enclosure / chassis |
+| cfg-p-0287 | ML370 G5 | ML | Tower / convertible rack |
+| cfg-p-0082 | DL165 G7 | DL | Rack |
+| cfg-p-0046 | CL380 | CL | Cluster / modular |
+| cfg-r-0006 | Apollo kl20 | Apollo / Compute | Rack / HPC |
+| cfg-p-0236 | ML30 Gen11 | ML | Tower / convertible rack |
+
+## Batch 18
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0297 | MicroServer Gen10 | MicroServer | Microserver |
+| cfg-r-0037 | Synergy 480 Gen10 | Synergy | Blade / compute module |
+| cfg-p-0337 | 8000 | Numeric | Legacy tower / rack |
+| cfg-r-0001 | Apollo 35 | Apollo / Compute | Rack / HPC |
+| cfg-p-0276 | ML350 Gen9 | ML | Tower / convertible rack |
+| cfg-p-0247 | ML115 G1 | ML | Tower / convertible rack |
+| cfg-p-0304 | m300 | Moonshot | Cartridge / microserver |
+| cfg-p-0378 | XL450 Gen10 | XL | Multi-node / dense rack |
+| cfg-p-0102 | DL320e Gen8 v2 | DL | Rack |
+| cfg-p-0048 | CL830 G2 | CL | Cluster / modular |
+| cfg-p-0122 | DL360 G7 | DL | Rack |
+| cfg-p-0264 | ML330 G2 | ML | Tower / convertible rack |
+| cfg-p-0262 | ML310e Gen8 v2 | ML | Tower / convertible rack |
+| cfg-p-0154 | DL385 G2 | DL | Rack |
+| cfg-p-0177 | DL580 G5 | DL | Rack |
+| cfg-p-0031 | BL465c Gen8 | BL | Blade |
+| cfg-p-0275 | ML350 G6 | ML | Tower / convertible rack |
+| cfg-p-0229 | e920t 2U | Edgeline | Edge blade |
+
+## Batch 19
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0301 | MicroServer N36L | MicroServer | Microserver |
+| cfg-p-0357 | XD680 | XD | HPC / AI rack |
+| cfg-p-0096 | DL320 G5p | DL | Rack |
+| cfg-p-0107 | DL325 Gen11 | DL | Rack |
+| cfg-p-0279 | ML350 Gen12 | ML | Tower / convertible rack |
+| cfg-p-0235 | ML30 Gen10 Plus | ML | Tower / convertible rack |
+| cfg-p-0159 | DL385 Gen10 | DL | Rack |
+| cfg-r-0025 | c3000 | Modular | Enclosure / chassis |
+| cfg-p-0371 | XL270d Gen9 | XL | Multi-node / dense rack |
+| cfg-p-0319 | 800 | Numeric | Legacy tower / rack |
+| cfg-p-0062 | DL120 G6 | DL | Rack |
+| cfg-r-0014 | Edgeline EL1000 | Edgeline | Edge system / chassis |
+| cfg-p-0105 | DL325 Gen10 Plus | DL | Rack |
+| cfg-r-0013 | Edgeline EL300 | Edgeline | Edge system / chassis |
+| cfg-p-0339 | SL2x170z G6 | SL | Multi-node / dense rack |
+| cfg-p-0355 | XD230 | XD | HPC / AI rack |
+| cfg-p-0155 | DL385 G5 | DL | Rack |
+| cfg-p-0182 | DL580 Gen12 | DL | Rack |
+
+## Batch 20
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0351 | SL335s G7 | SL | Multi-node / dense rack |
+| cfg-p-0293 | ML570 G3 | ML | Tower / convertible rack |
+| cfg-r-0018 | ProLiant Compute EL2000 chassis | Edgeline | Edge system / chassis |
+| cfg-p-0027 | BL465c G1 | BL | Blade |
+| cfg-p-0307 | m510 | Moonshot | Cartridge / microserver |
+| cfg-p-0092 | DL320 G2 | DL | Rack |
+| cfg-p-0329 | 4000 | Numeric | Legacy tower / rack |
+| cfg-p-0328 | 3000 | Numeric | Legacy tower / rack |
+| cfg-p-0356 | XD245 | XD | HPC / AI rack |
+| cfg-p-0152 | DL384 Gen12 | DL | Rack |
+| cfg-p-0191 | DL760 G1 | DL | Rack |
+| cfg-p-0377 | XL450 Gen9 | XL | Multi-node / dense rack |
+| cfg-p-0218 | EL240 Gen12 | EL | Edge compute |
+| cfg-p-0055 | DL20 Gen10 Plus | DL | Rack |
+| cfg-p-0017 | BL260c G5 | BL | Blade |
+| cfg-p-0291 | ML570 G1 | ML | Tower / convertible rack |
+| cfg-p-0160 | DL385 Gen10 Plus | DL | Rack |
+| cfg-p-0272 | ML350 G4 | ML | Tower / convertible rack |
+
+## Batch 21
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0241 | ML110 G5 | ML | Tower / convertible rack |
+| cfg-p-0269 | ML350 G1 | ML | Tower / convertible rack |
+| cfg-p-0281 | ML350e Gen8 v2 | ML | Tower / convertible rack |
+| cfg-p-0098 | DL320 Gen11 | DL | Rack |
+| cfg-p-0044 | BL685c G6 | BL | Blade |
+| cfg-p-0104 | DL325 Gen10 | DL | Rack |
+| cfg-r-0002 | Apollo 70 | Apollo / Compute | Rack / HPC |
+| cfg-p-0119 | DL360 G4p | DL | Rack |
+| cfg-p-0340 | SL160s G6 | SL | Multi-node / dense rack |
+| cfg-p-0336 | 7000 | Numeric | Legacy tower / rack |
+| cfg-p-0341 | SL160z G6 | SL | Multi-node / dense rack |
+| cfg-p-0028 | BL465c G5 | BL | Blade |
+| cfg-r-0030 | Moonshot chassis 2.0 | Modular | Enclosure / chassis |
+| cfg-p-0282 | ML350p Gen8 | ML | Tower / convertible rack |
+| cfg-p-0077 | DL160 Gen10 | DL | Rack |
+| cfg-p-0285 | ML370 G3 | ML | Tower / convertible rack |
+| cfg-r-0011 | Edgeline EL10 | Edgeline | Edge system / chassis |
+| cfg-p-0142 | DL380 G7 | DL | Rack |
+
+## Batch 22
+
+| ID | Candidate | Family | Form factor |
+|---|---|---|---|
+| cfg-p-0237 | ML110 G1 | ML | Tower / convertible rack |
+| cfg-p-0136 | DL380 G1 | DL | Rack |
+| cfg-p-0127 | DL360 Gen12 | DL | Rack |
+| cfg-r-0039 | Synergy 480 Gen11 | Synergy | Blade / compute module |
+| cfg-p-0342 | SL165s G7 | SL | Multi-node / dense rack |
+| cfg-p-0128 | DL360e Gen8 | DL | Rack |
+| cfg-p-0251 | ML150 G3 | ML | Tower / convertible rack |
+| cfg-p-0338 | RL300 Gen11 | RL | Rack |
+| cfg-p-0049 | CL1850 | CL | Cluster / modular |
+| cfg-p-0073 | DL160 G5p | DL | Rack |
+| cfg-p-0266 | ML330 G4 | ML | Tower / convertible rack |
+| cfg-p-0078 | DL160se G6 | DL | Rack |
+| cfg-p-0348 | SL230s Gen8 | SL | Multi-node / dense rack |
+| cfg-p-0368 | XL230k Gen10 | XL | Multi-node / dense rack |
+| cfg-p-0186 | DL585 G6 | DL | Rack |
+| cfg-p-0258 | ML310 G4 | ML | Tower / convertible rack |
+| cfg-p-0066 | DL140 G2 | DL | Rack |
+| cfg-p-0123 | DL360 Gen9 | DL | Rack |
