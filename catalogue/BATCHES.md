@@ -9,7 +9,7 @@ Seed 20261208. Original ProLiant data-row order followed by related catalogue or
 | Batch | Pairs | Front | Rear | Complete | Review |
 |---|---:|---:|---:|---:|---|
 | PILOT | 1 | 1 | 1 | 1 | MANUALLY_ACCEPTED |
-| Batch 01 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
+| Batch 01 | 19 | 19 | 19 | 1 (IN_PROGRESS) | NOT_READY (0/5) |
 | Batch 02 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 03 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 04 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
@@ -55,6 +55,17 @@ Seed 20261208. Original ProLiant data-row order followed by related catalogue or
 | cfg-p-0110 | DL340 Gen12 | DL | Rack |
 | cfg-p-0126 | DL360 Gen11 | DL | Rack |
 | cfg-p-0010 | BL25p G1 | BL | Blade |
+
+## Batch 01 checkpoint, December 9, 2026
+
+Completed pair: `cfg-p-0181`, DL580 Gen10 48 SFF. The two elevations passed rendered comparison and export validation. Live draw.io library import passed. All four shapes rendered in the sidebar. Eighteen assigned candidates remain. Resume Batch 01 before selecting Batch 02.
+
+| Candidate | Evidence gap |
+|---|---|
+| DL385p Gen8 8 SFF | Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. [Source 1](https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg) · [Source 2](https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg) · [Source 3](https://support.hpe.com/hpesc/public/api/document/c03351259#page=6) |
+| ML30 Gen9 | The checked front/rear composite is 502 × 508 px total and the front bezel hides the carriers. Seek matched, bezel-off 4 LFF or 8 SFF imagery and a rear photo with a compatible PSU option. [Source 1](https://cdn.shopify.com/s/files/1/0065/1906/2613/files/ML30_gen9_front-back.jpg?v=1587750570) · [Source 2](https://www.hpe.com/psnow/doc/c04834991.html) |
+| DL360 Gen11 | Checked chassis composite is 500 × 400 px with a front bezel, and the annotated rear is 811 × 553 px. A second front image is 1080 × 1080 px and also shows a bezel. Seek a matching bare front and native-resolution rear for one CTO configuration. [Source 1](https://www.sct-systems.com/catalog/images/HPE-ProLiant-DL360-Gen11.jpg) · [Source 2](https://maychutoancau.vn/wp-content/uploads/2024/06/mat-sau-dl360-gen11.jpg) · [Source 3](https://www.hpe.com/us/en/collaterals/collateral.a50004306enw.html) |
+| Apollo 4200 Gen10 | The 2400 × 1800 px front is the 48 SFF chassis. The 2400 × 1600 px rear shows four LFF bays, which HPE restricts to the 24 LFF chassis. Verify a compatible rear for the 48 SFF front or a qualifying 24 LFF front for the four-LFF rear. The listing for P07244-B21 labels its 2400 × 1800 px image as 24 LFF, but the photograph shows the vertical SFF carrier layout. [Source 1](https://cdn.cs.1worldsync.com/1c/82/1c828749-e239-454f-b574-1c8db72600cf.jpg) · [Source 2](https://www.etb-tech.com/media/catalog/category/Apollo_2400_Rear_1x24_4HDD_Zoom.jpg) · [Source 3](https://support.hpe.com/hpesc/public/api/document/a00061191en_us) · [Mislabeled front](https://www.serversstorages.com/photo/ps152094567-p07244_b21_hpe_storage_server_apollo_4200_gen10_24lff_cto_svr.jpg) |
 
 ## Batch 02
 

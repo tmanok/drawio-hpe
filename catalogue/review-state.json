@@ -76,10 +76,18 @@
         "cfg-p-0126",
         "cfg-p-0010"
       ],
-      "completion_status": "PENDING_PRODUCTION",
-      "completed_configuration_ids": [],
+      "completion_status": "IN_PROGRESS",
+      "completed_configuration_ids": [
+        "cfg-p-0181"
+      ],
       "artwork_revision": null,
-      "artwork_fingerprints": {},
+      "artwork_fingerprints": {
+        "vector-sources/DL580-Gen10-48SFF-front.svg": "9382b0c93dfcdbc51204a4c12c2cb0716653af76",
+        "vector-sources/DL580-Gen10-48SFF-rear.svg": "83ede65a5e608847a8867ad28677226dc033b9a7",
+        "vector-sources/DL580-Gen10-48SFF-front.xml": "a1406e48e50599a1ba52a240eba98512ab521b98",
+        "vector-sources/DL580-Gen10-48SFF-rear.xml": "1974da91ac6ba383b214c88d6b03d487c67ab2ff",
+        "vector-hq/HP-HPE-Library.xml": "d3714d89ecbd28dbdc4ca0f0d9462d79af4aa387"
+      },
       "review_status": "NOT_READY",
       "reviews_completed": 0,
       "last_synchronized_google_docs_counter": 0,
@@ -93,8 +101,46 @@
       "corrected_artwork_fingerprints": {},
       "pending_independent_verification": false,
       "counter_sync_conflict": null,
-      "blocking_conditions": [],
-      "next_eligible_action": "PRODUCE_OR_RESUME_WHEN_EARLIEST_AND_GATES_CLEAR"
+      "blocking_conditions": [
+        {
+          "configuration_id": "cfg-p-0164",
+          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos.",
+          "evidence_urls": [
+            "https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg",
+            "https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg",
+            "https://support.hpe.com/hpesc/public/api/document/c03351259#page=6"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0233",
+          "reason": "The checked front/rear composite is 502 × 508 px total and the front bezel hides the carriers. Seek matched, bezel-off 4 LFF or 8 SFF imagery and a rear photo with a compatible PSU option.",
+          "evidence_urls": [
+            "https://cdn.shopify.com/s/files/1/0065/1906/2613/files/ML30_gen9_front-back.jpg?v=1587750570",
+            "https://www.hpe.com/psnow/doc/c04834991.html"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0126",
+          "reason": "Checked chassis composite is 500 × 400 px with a front bezel, and the annotated rear is 811 × 553 px. A second front image is 1080 × 1080 px and also shows a bezel. Seek a matching bare front and native-resolution rear for one CTO configuration.",
+          "evidence_urls": [
+            "https://www.sct-systems.com/catalog/images/HPE-ProLiant-DL360-Gen11.jpg",
+            "https://maychutoancau.vn/wp-content/uploads/2024/06/mat-sau-dl360-gen11.jpg",
+            "https://www.hpe.com/us/en/collaterals/collateral.a50004306enw.html"
+          ]
+        },
+        {
+          "configuration_id": "cfg-r-0004",
+          "reason": "The 2400 × 1800 px front is the 48 SFF chassis. The 2400 × 1600 px rear shows four LFF bays, which HPE restricts to the 24 LFF chassis. Verify a compatible rear for the 48 SFF front or a qualifying 24 LFF front for the four-LFF rear. The listing for P07244-B21 labels its 2400 × 1800 px image as 24 LFF, but the photograph shows the vertical SFF carrier layout.",
+          "evidence_urls": [
+            "https://cdn.cs.1worldsync.com/1c/82/1c828749-e239-454f-b574-1c8db72600cf.jpg",
+            "https://www.etb-tech.com/media/catalog/category/Apollo_2400_Rear_1x24_4HDD_Zoom.jpg",
+            "https://support.hpe.com/hpesc/public/api/document/a00061191en_us",
+            "https://www.serversstorages.com/photo/ps152094567-p07244_b21_hpe_storage_server_apollo_4200_gen10_24lff_cto_svr.jpg"
+          ]
+        }
+      ],
+      "next_eligible_action": "RESUME_INCOMPLETE_BATCH_WHEN_REVIEW_GATES_CLEAR",
+      "artwork_revision_resolution": "The checkpoint commit that first records these exact blobs is the revision for this incomplete batch. artwork_revision remains null until there is a completed batch to audit."
     },
     "Batch 02": {
       "batch_id": "Batch 02",
