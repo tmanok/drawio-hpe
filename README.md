@@ -4,9 +4,9 @@ Original vector hardware elevations for diagrams.net (draw.io), made for physica
 
 **Two matching shapes per server configuration: front and rear.** Use the front for rack placement and the rear for networking, management and power cabling.
 
-## Pilot — HP ProLiant DL380p Gen8
+## Pilot: HP ProLiant DL380p Gen8
 
-2U, 8 SFF, four-port 1GbE FlexibleLOM, primary riser, one PSU and blank. Other bay and rear configurations are separate future entries.
+2U, 8 SFF, four-port 1GbE FlexibleLOM, both three-slot risers, two PSUs, and all eight drive trays populated. Other bay and rear configurations are separate future entries.
 
 **Front elevation**
 
@@ -33,12 +33,13 @@ Rack elevations use a common nominal 1200 × 109.09-per-U scale; non-rack equipm
 
 - [Combined library](vector-hq/HP-HPE-Library.xml)
 - [Vector source files](vector-sources/)
-- [Photo references](vector-sources/PHOTO-REFERENCES.md) — direct photo and SVG links side by side for both faces.
-- [Production workflow](WORKFLOW.md) — research, drawing, validation and review gates.
+- [Photo references](vector-sources/PHOTO-REFERENCES.md): direct photo and SVG links side by side for both faces.
+- [Reusable components](components/) : Gen8 SmartDrive and SID source artwork.
+- [Production workflow](WORKFLOW.md): research, drawing, validation and review gates.
 
 ## Scope and status
 
-The intended collection spans HP, HPE and legacy Compaq ProLiant rack servers, towers, blades and edge compute, with related chassis considered separately. Distinct drive-bay and rear I/O variants must be identified rather than assumed interchangeable. This is a single-configuration pilot; rendered visual QA, maintainer approval and live draw.io import are pending. No batch work has started.
+The intended collection spans HP, HPE and legacy Compaq ProLiant rack servers, towers, blades and edge compute, with related chassis considered separately. Default drawings populate all supported drive trays, risers and power supplies. Optional expansion cards are not invented. Distinct drive-bay and rear I/O variants must be identified rather than assumed interchangeable. This is a single-configuration pilot; rendered visual QA, maintainer approval and live draw.io import are pending. No batch work has started.
 
 ## Attribution
 
