@@ -39,7 +39,7 @@ Rack elevations use a common nominal 1200 × 109.09-per-U scale; non-rack equipm
 
 ## Scope and status
 
-The intended collection spans HP, HPE and legacy Compaq ProLiant rack servers, towers, blades and edge compute, with related chassis considered separately. Default drawings populate all supported drive trays, risers and power supplies. Optional expansion cards are not invented. Distinct drive-bay and rear I/O variants must be identified rather than assumed interchangeable. This is a single-configuration pilot; rendered visual QA, maintainer approval and live draw.io import are pending. No batch work has started.
+The intended collection spans HP, HPE and legacy Compaq ProLiant rack servers, towers, blades and edge compute, with related chassis considered separately. Default drawings populate all supported drive trays, risers and power supplies. Optional expansion cards are not invented. Distinct drive-bay and rear I/O variants must be identified rather than assumed interchangeable. This is a single-configuration pilot; rendered visual QA, maintainer approval and live draw.io import are pending. Daily batch expansion is authorized; the pilot is the only completed drawing pair at setup.
 
 ## Attribution
 

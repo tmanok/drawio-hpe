@@ -23,5 +23,9 @@ Every completed configuration needs independent front and rear SVGs of identical
 ## Export and validate
 Generate individual XML libraries and append the two shapes to the combined library from the exact SVG source; use fixed aspect and explicit normalized cable anchors on actual connectors, not LEDs, disks or empty slots. Parse all XML, compare embedded SVG byte-for-byte with the source, check dimensions, unique titles, anchors, links, and complete pairs. Render both SVGs and compare against the photos; inspect overlap, clipping, counts and positions. Test live draw.io import when possible and record unavailable checks. Never label unreviewed output approved. Maintain one reference-table row per configuration with both photos and SVGs, documentation, anchor counts and QA status. Update the README and catalogue together.
 
+## Connector and carrier checks
+
+Check SmartDrive release-button color and position against generation-specific component references. Draw DE-9 serial and DE-15 VGA connectors with a shared rounded D-sub shell profile at the same physical scale where appropriate, using the correct pin pattern, connector gender, color, mounting screws and orientation. Preserve connector distinctions rather than using a common generic port.
+
 ## Review gate
-This pilot is a single configuration. Do not schedule or start batches before maintainer approval. After approval, establish a reproducible mixed queue of 9-19 unique configurations per batch, one atomic commit per batch, stopping after each for review. Preserve accepted drawings; record corrections and blocked items. Distinguish catalogue candidates from drawn and approved configurations. No release or upstream PR without approval.
+This pilot is a single configuration. The maintainer has authorized daily automation. Establish a reproducible mixed queue of 9-19 unique configurations per batch, one atomic commit per batch, stopping after each for reporting and optional review. Preserve accepted drawings; record corrections and blocked items. Distinguish catalogue candidates from drawn and approved configurations. No release or upstream PR without approval.
