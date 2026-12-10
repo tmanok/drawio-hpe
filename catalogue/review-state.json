@@ -80,7 +80,8 @@
       "completed_configuration_ids": [
         "cfg-p-0181",
         "cfg-r-0004",
-        "cfg-p-0110"
+        "cfg-p-0110",
+        "cfg-p-0010"
       ],
       "artwork_revision": null,
       "artwork_fingerprints": {
@@ -88,7 +89,7 @@
         "vector-sources/DL580-Gen10-48SFF-rear.svg": "83ede65a5e608847a8867ad28677226dc033b9a7",
         "vector-sources/DL580-Gen10-48SFF-front.xml": "a1406e48e50599a1ba52a240eba98512ab521b98",
         "vector-sources/DL580-Gen10-48SFF-rear.xml": "1974da91ac6ba383b214c88d6b03d487c67ab2ff",
-        "vector-hq/HP-HPE-Library.xml": "f44aaa039ba3c37e517386514afd4ee1dea006f2",
+        "vector-hq/HP-HPE-Library.xml": "5d9e46c8fb6bc370bdc112fa97ad4c66cc1b1071",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.svg": "086690d41a190aad7643848f7ca2dee2fcb47068",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.svg": "69328773bdfa35b00632d0b6ecd146076b135839",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.xml": "b35a78859d213227c5c7340a20b8e1a9704615a8",
@@ -96,7 +97,11 @@
         "vector-sources/DL340-Gen12-12LFF-front.svg": "740a0065f9702477fe229ebc2f9e3d8316f7fce1",
         "vector-sources/DL340-Gen12-12LFF-front.xml": "669e83b710dc085edc4b9074b7a688e6c51a37bc",
         "vector-sources/DL340-Gen12-12LFF-rear.svg": "b2523451dd887e66163fb7679ae1060cb2b4218b",
-        "vector-sources/DL340-Gen12-12LFF-rear.xml": "3863a15556213f43c8e55d50ff888185d3a62796"
+        "vector-sources/DL340-Gen12-12LFF-rear.xml": "3863a15556213f43c8e55d50ff888185d3a62796",
+        "vector-sources/BL25p-G1-2SCSI-front.svg": "300c612e45dbc67c2e79fa374e23ffbbf6aadc8d",
+        "vector-sources/BL25p-G1-2SCSI-front.xml": "862d4686916b13a96efc68a2b8dcf19748c20cdd",
+        "vector-sources/BL25p-G1-2SCSI-rear.svg": "5a458860f90d8ccf888d360c43be9ba521ce67d5",
+        "vector-sources/BL25p-G1-2SCSI-rear.xml": "d7a8266259dec23c505df0f9218c993639a69cec"
       },
       "review_status": "NOT_READY",
       "reviews_completed": 0,

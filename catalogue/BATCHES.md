@@ -9,7 +9,7 @@ Seed 20261208. Original ProLiant data-row order followed by related catalogue or
 | Batch | Pairs | Front | Rear | Complete | Review |
 |---|---:|---:|---:|---:|---|
 | PILOT | 1 | 1 | 1 | 1 | MANUALLY_ACCEPTED |
-| Batch 01 | 19 | 19 | 19 | 3 (IN_PROGRESS) | NOT_READY (0/5) |
+| Batch 01 | 19 | 19 | 19 | 4 (IN_PROGRESS) | NOT_READY (0/5) |
 | Batch 02 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 03 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 04 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
@@ -58,7 +58,7 @@ Seed 20261208. Original ProLiant data-row order followed by related catalogue or
 
 ## Batch 01 checkpoint, December 9, 2026
 
-Completed pair: `cfg-p-0181`, DL580 Gen10 48 SFF. The two elevations passed rendered comparison and export validation. Live draw.io library import passed. All four shapes rendered in the sidebar. Completed pair: `cfg-r-0004`, Apollo 4200 Gen10 24 LFF + 4 LFF rear. Both faces passed rendered visual comparison and export validation. Live draw.io import is pending for this pair. Completed pair: `cfg-p-0110`, DL340 Gen12 12 LFF. Both elevations passed rendered comparison and SVG/XML validation. Live draw.io import pending. Sixteen assigned candidates remain. Resume Batch 01 before selecting Batch 02.
+Completed pair: `cfg-p-0181`, DL580 Gen10 48 SFF. The two elevations passed rendered comparison and export validation. Live draw.io library import passed. All four shapes rendered in the sidebar. Completed pair: `cfg-r-0004`, Apollo 4200 Gen10 24 LFF + 4 LFF rear. Both faces passed rendered visual comparison and export validation. Live draw.io import is pending for this pair. Completed pair: `cfg-p-0110`, DL340 Gen12 12 LFF. Both elevations passed rendered comparison and SVG/XML validation. Live draw.io import pending. December 10 checkpoint: cfg-p-0010, BL25p G1 with both SCSI carriers installed. Fifteen assigned candidates remain. Resume Batch 01 before selecting Batch 02.
 
 | Candidate | Evidence gap |
 |---|---|
