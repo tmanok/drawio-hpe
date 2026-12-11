@@ -81,7 +81,9 @@
         "cfg-p-0181",
         "cfg-r-0004",
         "cfg-p-0110",
-        "cfg-p-0010"
+        "cfg-p-0010",
+        "cfg-p-0233",
+        "cfg-p-0126"
       ],
       "artwork_revision": null,
       "artwork_fingerprints": {
@@ -89,7 +91,7 @@
         "vector-sources/DL580-Gen10-48SFF-rear.svg": "83ede65a5e608847a8867ad28677226dc033b9a7",
         "vector-sources/DL580-Gen10-48SFF-front.xml": "a1406e48e50599a1ba52a240eba98512ab521b98",
         "vector-sources/DL580-Gen10-48SFF-rear.xml": "1974da91ac6ba383b214c88d6b03d487c67ab2ff",
-        "vector-hq/HP-HPE-Library.xml": "5d9e46c8fb6bc370bdc112fa97ad4c66cc1b1071",
+        "vector-hq/HP-HPE-Library.xml": "14872b76879d3520ac30a4c3720d5502a8bf2545",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.svg": "086690d41a190aad7643848f7ca2dee2fcb47068",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.svg": "69328773bdfa35b00632d0b6ecd146076b135839",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.xml": "b35a78859d213227c5c7340a20b8e1a9704615a8",
@@ -101,7 +103,15 @@
         "vector-sources/BL25p-G1-2SCSI-front.svg": "300c612e45dbc67c2e79fa374e23ffbbf6aadc8d",
         "vector-sources/BL25p-G1-2SCSI-front.xml": "862d4686916b13a96efc68a2b8dcf19748c20cdd",
         "vector-sources/BL25p-G1-2SCSI-rear.svg": "5a458860f90d8ccf888d360c43be9ba521ce67d5",
-        "vector-sources/BL25p-G1-2SCSI-rear.xml": "d7a8266259dec23c505df0f9218c993639a69cec"
+        "vector-sources/BL25p-G1-2SCSI-rear.xml": "d7a8266259dec23c505df0f9218c993639a69cec",
+        "vector-sources/ML30-Gen9-4LFF-front.svg": "3de3ddba9b42639c475b54e6cc5faf60d300cfa4",
+        "vector-sources/ML30-Gen9-4LFF-front.xml": "b9781567c9d777e11ae6c66175af98217e77bf45",
+        "vector-sources/ML30-Gen9-4LFF-rear.svg": "03018e48812c410c6d0cd0e6798a93e67203e3a4",
+        "vector-sources/ML30-Gen9-4LFF-rear.xml": "0beadddf98ff274e4448a59af9132841e9b9e93e",
+        "vector-sources/DL360-Gen11-20EDSFF-front.svg": "ca59519053d8ab4d03125e8814bbd2dd66645a4c",
+        "vector-sources/DL360-Gen11-20EDSFF-front.xml": "08fda8bf11bc5738d39c378c9ecbe22518f0fc78",
+        "vector-sources/DL360-Gen11-20EDSFF-rear.svg": "541b569aeb11d17284d2eb88e1294d271028e1aa",
+        "vector-sources/DL360-Gen11-20EDSFF-rear.xml": "79b27dbb27ec167ad94d3ccc48a1b8b5d532cfad"
       },
       "review_status": "NOT_READY",
       "reviews_completed": 0,
@@ -119,34 +129,55 @@
       "blocking_conditions": [
         {
           "configuration_id": "cfg-p-0164",
-          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos.",
+          "reason": "Both checked gallery files are 1600 \u00d7 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos.",
           "evidence_urls": [
             "https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg",
             "https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg",
             "https://support.hpe.com/hpesc/public/api/document/c03351259#page=6"
           ]
-        },
+        }
+      ],
+      "next_eligible_action": "RESUME_INCOMPLETE_BATCH_WHEN_REVIEW_GATES_CLEAR",
+      "artwork_revision_resolution": "The checkpoint commit that first records these exact blobs is the revision for this incomplete batch. artwork_revision remains null until there is a completed batch to audit.",
+      "resolved_blocking_conditions": [
         {
           "configuration_id": "cfg-p-0233",
-          "reason": "The checked front/rear composite is 502 × 508 px total and the front bezel hides the carriers. Seek matched, bezel-off 4 LFF or 8 SFF imagery and a rear photo with a compatible PSU option.",
+          "reason": "The checked front/rear composite is 502 \u00d7 508 px total and the front bezel hides the carriers. Seek matched, bezel-off 4 LFF or 8 SFF imagery and a rear photo with a compatible PSU option.",
           "evidence_urls": [
             "https://cdn.shopify.com/s/files/1/0065/1906/2613/files/ML30_gen9_front-back.jpg?v=1587750570",
             "https://www.hpe.com/psnow/doc/c04834991.html"
-          ]
+          ],
+          "resolved_date": "2026-12-11",
+          "replacement_evidence_urls": [
+            "https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4938.jpg",
+            "https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4949.jpg",
+            "https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4939.jpg",
+            "https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4952.jpg",
+            "https://content.etilize.com/User-Manual/1035420017.pdf#page=6",
+            "https://content.etilize.com/User-Manual/1035420017.pdf#page=8",
+            "https://www.hpe.com/psnow/doc/c04834991.html"
+          ],
+          "resolution": "Qualified matched bezel-off faces and exact variant details verified."
         },
         {
           "configuration_id": "cfg-p-0126",
-          "reason": "A 2400 × 1800 1WorldSync rear image clears the width gate at about 2050 px and shows the NS204i-u, serial module and two 800 W PSUs. Its paired 2400 × 1800 front shows a bezel over the carriers. The Techbuyer CTO chassis image is 1100 × 1100 px. Seek a qualifying un-bezeled front and confirm the selected rear riser and boot option against it.",
+          "reason": "A 2400 \u00d7 1800 1WorldSync rear image clears the width gate at about 2050 px and shows the NS204i-u, serial module and two 800 W PSUs. Its paired 2400 \u00d7 1800 front shows a bezel over the carriers. The Techbuyer CTO chassis image is 1100 \u00d7 1100 px. Seek a qualifying un-bezeled front and confirm the selected rear riser and boot option against it.",
           "evidence_urls": [
             "https://cdn.cs.1worldsync.com/fa/4b/fa4ba49f-7680-443d-9ecc-fa554c0ad813.jpg",
             "https://cdn.cs.1worldsync.com/68/9f/689fc2ce-9150-4b3a-aabc-2f2425b2174f.jpg",
             "https://www.techbuyer.com/media/catalog/product/P/5/P52499_B21_hpe_proliant_dl360_g11_8sff_server_01_f056.jpg",
             "https://www.hpe.com/us/en/collaterals/collateral.a50004306enw.html"
-          ]
+          ],
+          "resolved_date": "2026-12-11",
+          "replacement_evidence_urls": [
+            "https://support.hpe.com/hpesc/public/api/document/a50004306enw#page=4",
+            "https://cdn.cs.1worldsync.com/68/9f/689fc2ce-9150-4b3a-aabc-2f2425b2174f.jpg",
+            "https://support.hpe.com/hpesc/public/api/document/a50004306enw#page=7",
+            "https://cdn.accentuate.io/8789546500408/-1701723062775/HPE-ProLiant-DL360-Gen11-Server-User-Guide-v1731101384704.pdf#page=25"
+          ],
+          "resolution": "Qualified manufacturer 20 EDSFF front, carrier drawing and compatible rear verified. Earlier 8 SFF front gap remains for that separate variant."
         }
-      ],
-      "next_eligible_action": "RESUME_INCOMPLETE_BATCH_WHEN_REVIEW_GATES_CLEAR",
-      "artwork_revision_resolution": "The checkpoint commit that first records these exact blobs is the revision for this incomplete batch. artwork_revision remains null until there is a completed batch to audit."
+      ]
     },
     "Batch 02": {
       "batch_id": "Batch 02",

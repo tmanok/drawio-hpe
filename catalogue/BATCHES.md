@@ -9,7 +9,7 @@ Seed 20261208. Original ProLiant data-row order followed by related catalogue or
 | Batch | Pairs | Front | Rear | Complete | Review |
 |---|---:|---:|---:|---:|---|
 | PILOT | 1 | 1 | 1 | 1 | MANUALLY_ACCEPTED |
-| Batch 01 | 19 | 19 | 19 | 4 (IN_PROGRESS) | NOT_READY (0/5) |
+| Batch 01 | 19 | 19 | 19 | 6 (IN_PROGRESS) | NOT_READY (0/5) |
 | Batch 02 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 03 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 04 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
@@ -65,6 +65,8 @@ Completed pair: `cfg-p-0181`, DL580 Gen10 48 SFF. The two elevations passed rend
 | DL385p Gen8 8 SFF | Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. [Source 1](https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg) · [Source 2](https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg) · [Source 3](https://support.hpe.com/hpesc/public/api/document/c03351259#page=6) |
 | ML30 Gen9 | The checked front/rear composite is 502 × 508 px total and the front bezel hides the carriers. Seek matched, bezel-off 4 LFF or 8 SFF imagery and a rear photo with a compatible PSU option. [Source 1](https://cdn.shopify.com/s/files/1/0065/1906/2613/files/ML30_gen9_front-back.jpg?v=1587750570) · [Source 2](https://www.hpe.com/psnow/doc/c04834991.html) |
 | DL360 Gen11 | A 2400 × 1800 1WorldSync rear image clears the width gate at about 2050 px and shows the NS204i-u, serial module and two 800 W PSUs. Its paired 2400 × 1800 front shows a bezel over the carriers. The Techbuyer CTO chassis image is 1100 × 1100 px. Seek a qualifying un-bezeled front and confirm the selected rear riser and boot option against it. [Rear photo](https://cdn.cs.1worldsync.com/68/9f/689fc2ce-9150-4b3a-aabc-2f2425b2174f.jpg) · [Bezeled front](https://cdn.cs.1worldsync.com/fa/4b/fa4ba49f-7680-443d-9ecc-fa554c0ad813.jpg) · [Techbuyer photo](https://www.techbuyer.com/media/catalog/product/P/5/P52499_B21_hpe_proliant_dl360_g11_8sff_server_01_f056.jpg) |
+
+December 11 checkpoint: Completed and rendered both faces for cfg-p-0233, ML30 Gen9 4 LFF hot-plug tower with bezel removed, and cfg-p-0126, DL360 Gen11 20 EDSFF. The library holds 14 shapes. Batch 01 is IN_PROGRESS with six of 19 pairs, and no independent audit is due until Batch 01 is complete. Thirteen assigned configurations remain. The DL360 Gen11 8 SFF reference gap recorded below is history for a separately configured front, not the front of the drawn 20 EDSFF pair. The DL385p Gen8 chassis pair still needs native photographs that meet the face-width minimum.
 
 ### Photo research handoff, December 9, 2026
 
