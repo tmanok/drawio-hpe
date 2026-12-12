@@ -30,8 +30,9 @@ Original vector hardware elevations for diagrams.net (draw.io), made for physica
 | HP ProLiant BL25p G1 (2 SCSI) | [SVG](vector-sources/BL25p-G1-2SCSI-front.svg) | [SVG](vector-sources/BL25p-G1-2SCSI-rear.svg) | [Front XML](vector-sources/BL25p-G1-2SCSI-front.xml) · [Rear XML](vector-sources/BL25p-G1-2SCSI-rear.xml) |
 | HPE ProLiant ML30 Gen9 (4 LFF, bezel removed) | [SVG](vector-sources/ML30-Gen9-4LFF-front.svg) | [SVG](vector-sources/ML30-Gen9-4LFF-rear.svg) | [Front XML](vector-sources/ML30-Gen9-4LFF-front.xml) · [Rear XML](vector-sources/ML30-Gen9-4LFF-rear.xml) |
 | HPE ProLiant DL360 Gen11 (20 EDSFF) | [SVG](vector-sources/DL360-Gen11-20EDSFF-front.svg) | [SVG](vector-sources/DL360-Gen11-20EDSFF-rear.svg) | [Front XML](vector-sources/DL360-Gen11-20EDSFF-front.xml) · [Rear XML](vector-sources/DL360-Gen11-20EDSFF-rear.xml) |
+| HPE ProLiant DL525 Gen13 20 EDSFF | [SVG](vector-sources/DL525-Gen13-20EDSFF-front.svg) | [SVG](vector-sources/DL525-Gen13-20EDSFF-rear.svg) | [Front XML](vector-sources/DL525-Gen13-20EDSFF-front.xml) · [Rear XML](vector-sources/DL525-Gen13-20EDSFF-rear.xml) |
 
-Batch 01 is in progress with 6 of 19 queued pairs drawn. The combined library contains 14 shapes for seven physical configurations. [Sources and QA](vector-sources/PHOTO-REFERENCES.md)
+Batch 01 is in progress with 7 of 19 queued pairs drawn. The combined library contains 16 shapes for eight physical configurations. [Sources and QA](vector-sources/PHOTO-REFERENCES.md)
 
 ## Installation
 
@@ -52,7 +53,7 @@ Rack elevations use a common nominal 1200 × 109.09-per-U scale; non-rack equipm
 
 ## Scope and status
 
-The intended collection spans HP, HPE and legacy Compaq ProLiant rack servers, towers, blades and edge compute, with related chassis considered separately. Default drawings populate all supported drive trays, risers and power supplies. Optional expansion cards are not invented. Distinct drive-bay and rear I/O variants must be identified rather than assumed interchangeable. The exact DL380p Gen8 8 SFF pilot revision c8fd35a74580f4a5d1d46c716e5945d292fc6d55 is manually accepted. Independent rendered visual QA and live draw.io import remain pending. The DL580 Gen10, Apollo 4200 Gen10, DL340 Gen12, BL25p G1, ML30 Gen9 and DL360 Gen11 pairs are production checkpoints pending Batch 01 independent review.
+The intended collection spans HP, HPE and legacy Compaq ProLiant rack servers, towers, blades and edge compute, with related chassis considered separately. Default drawings populate all supported drive trays, risers and power supplies. Optional expansion cards are not invented. Distinct drive-bay and rear I/O variants must be identified rather than assumed interchangeable. The exact DL380p Gen8 8 SFF pilot revision c8fd35a74580f4a5d1d46c716e5945d292fc6d55 is manually accepted. Independent rendered visual QA and live draw.io import remain pending. The DL580 Gen10, Apollo 4200 Gen10, DL340 Gen12, BL25p G1, ML30 Gen9, DL360 Gen11 and DL525 Gen13 pairs are production checkpoints pending Batch 01 independent review.
 
 ## Attribution
 

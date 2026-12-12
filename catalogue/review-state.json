@@ -83,7 +83,8 @@
         "cfg-p-0110",
         "cfg-p-0010",
         "cfg-p-0233",
-        "cfg-p-0126"
+        "cfg-p-0126",
+        "cfg-p-0166"
       ],
       "artwork_revision": null,
       "artwork_fingerprints": {
@@ -91,7 +92,7 @@
         "vector-sources/DL580-Gen10-48SFF-rear.svg": "83ede65a5e608847a8867ad28677226dc033b9a7",
         "vector-sources/DL580-Gen10-48SFF-front.xml": "a1406e48e50599a1ba52a240eba98512ab521b98",
         "vector-sources/DL580-Gen10-48SFF-rear.xml": "1974da91ac6ba383b214c88d6b03d487c67ab2ff",
-        "vector-hq/HP-HPE-Library.xml": "14872b76879d3520ac30a4c3720d5502a8bf2545",
+        "vector-hq/HP-HPE-Library.xml": "5e50cc3c54b6b207eb7105340ea7637805d99a00",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.svg": "086690d41a190aad7643848f7ca2dee2fcb47068",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.svg": "69328773bdfa35b00632d0b6ecd146076b135839",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.xml": "b35a78859d213227c5c7340a20b8e1a9704615a8",
@@ -111,7 +112,11 @@
         "vector-sources/DL360-Gen11-20EDSFF-front.svg": "ca59519053d8ab4d03125e8814bbd2dd66645a4c",
         "vector-sources/DL360-Gen11-20EDSFF-front.xml": "08fda8bf11bc5738d39c378c9ecbe22518f0fc78",
         "vector-sources/DL360-Gen11-20EDSFF-rear.svg": "541b569aeb11d17284d2eb88e1294d271028e1aa",
-        "vector-sources/DL360-Gen11-20EDSFF-rear.xml": "79b27dbb27ec167ad94d3ccc48a1b8b5d532cfad"
+        "vector-sources/DL360-Gen11-20EDSFF-rear.xml": "79b27dbb27ec167ad94d3ccc48a1b8b5d532cfad",
+        "vector-sources/DL525-Gen13-20EDSFF-front.svg": "dbe94fed442472ab3f37e9a197c04ac51cd5da71",
+        "vector-sources/DL525-Gen13-20EDSFF-front.xml": "2e3b65a7a258aac810648a049a074beb04769746",
+        "vector-sources/DL525-Gen13-20EDSFF-rear.svg": "2e6a50f4a50c7b6fdfc2d24cfd746098eac52e32",
+        "vector-sources/DL525-Gen13-20EDSFF-rear.xml": "e4ee1560ac5a3d9fc87badfecf0684495a401534"
       },
       "review_status": "NOT_READY",
       "reviews_completed": 0,
@@ -134,6 +139,15 @@
             "https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg",
             "https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg",
             "https://support.hpe.com/hpesc/public/api/document/c03351259#page=6"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0064",
+          "reason": "Serverworlds 777426-B21 original front and rear are 1600 \u00d7 1600 px files. Their foreground spans at most 1426 px front and 1390 px rear, below 1600 px across the actual face. The 2560w front endpoint also returns a 1600 px image. Seek larger exact 8 SFF front and compatible rear photos.",
+          "evidence_urls": [
+            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109897/777426-B21_Front__98305.1742925841.jpg?c=2",
+            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109899/777426-B21_Back__56674.1742925848.jpg?c=2",
+            "https://support.hpe.com/hpesc/public/api/document/c04447808"
           ]
         }
       ],

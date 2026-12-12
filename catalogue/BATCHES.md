@@ -9,7 +9,7 @@ Seed 20261208. Original ProLiant data-row order followed by related catalogue or
 | Batch | Pairs | Front | Rear | Complete | Review |
 |---|---:|---:|---:|---:|---|
 | PILOT | 1 | 1 | 1 | 1 | MANUALLY_ACCEPTED |
-| Batch 01 | 19 | 19 | 19 | 6 (IN_PROGRESS) | NOT_READY (0/5) |
+| Batch 01 | 19 | 19 | 19 | 7 (IN_PROGRESS) | NOT_READY (0/5) |
 | Batch 02 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 03 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 04 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
@@ -111,6 +111,15 @@ These three Batch 01 configurations have verified references. Each still needs b
 | BL25p G1 | Both 3648 × 2736 originals exceed 1600 px across the blade. HP user guide 377853-001 pp. 8 to 10 shows LED detail, both populated carriers and a straight-on rear. Use the left power and right signal connector positions from p. 10. [Front](https://upload.wikimedia.org/wikipedia/commons/4/45/Azuremyst_EU_retired_WoW_server_blade_%286846111093%29.jpg) · [Rear](https://upload.wikimedia.org/wikipedia/commons/d/d9/Azuremyst_EU_retired_WoW_server_blade_%286846114425%29.jpg) · [Front drawing](https://www.somanuals.com/html/9/HP-Hewlett-Packard-Server-BL25P-User-Manual.html#9_0) · [Rear drawing](https://www.somanuals.com/html/9/HP-Hewlett-Packard-Server-BL25P-User-Manual.html#10_0) |
 | DL360 Gen11 20 EDSFF | QuickSpecs p. 4 embeds an 1800 × 562 populated EDSFF front. The face spans about 1615 px. HPE identifies the standard rear and the two x8 OCP interfaces for this variant on p. 7. The 2400 × 1800 rear photo shows both PSUs. Use two processors for the secondary riser. Omit the optional SID on this variant. The separate 8 SFF front still needs a larger source. [Populated front](https://support.hpe.com/hpesc/public/api/document/a50004306enw#page=4) · [Rear](https://cdn.cs.1worldsync.com/68/9f/689fc2ce-9150-4b3a-aabc-2f2425b2174f.jpg) · [Rear options](https://support.hpe.com/hpesc/public/api/document/a50004306enw#page=7) · [Carrier diagram](https://support.hpe.com/hpesc/public/docDisplay?docId=sd00002445en_us&page=GUID-DF7F784E-21F4-41F4-B95E-546AD74A66F5.html) |
 | ML30 Gen9 4 LFF | Matched bezel-off front and rear exceed 1600 px across the face. Detached carriers and power supply detail are documented in the batch handoff. [Front](https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4938.jpg) · [Rear](https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4949.jpg) · [Carriers](https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4939.jpg) · [PSU](https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4952.jpg) · [QuickSpecs](https://www.hpe.com/psnow/doc/c04834991.html) |
+
+### December 12 checkpoint
+
+Added `cfg-p-0166`, HPE ProLiant DL525 Gen13 20 EDSFF, with all 20 carriers, three half-height PCIe slot covers, two 1000 W M-CRPS and two modules in the rear NS204mff. HPE's native front image shows the same EDSFF CTO chassis with 16 installed E3.S drives and the alternate center module. QuickSpecs p. 7 shows the exact four-drive center cage used in this stencil; pp. 8 and 18 list 20-drive x2 direct attach for CQ1 2027. No optional serial or OCP network card is specified. Both faces passed rendered production QA and XML validation. Live diagrams.net library import passed for both elevations. Batch 01 is IN_PROGRESS, with seven of 19 pairs and 12 still queued. The combined library holds 16 shapes.
+
+| Configuration | Evidence checked and result |
+|---|---|
+| HPE ProLiant DL525 Gen13 20 EDSFF | [Native HPE front](https://assets.ext.hpe.com/is/image/hpedam/s00016504?scl=1&fmt=png-alpha) · [Native HPE rear](https://assets.ext.hpe.com/is/image/hpedam/s00016505?scl=1&fmt=png-alpha) · [20-bay diagram](https://support.hpe.com/hpesc/public/api/document/a50014669enw#page=7) |
+| DL120 Gen9 8 SFF | Serverworlds 777426-B21 original front and rear are 1600 × 1600 px files. Their foreground spans at most 1426 px front and 1390 px rear, below 1600 px across the actual face. The 2560w front endpoint also returns a 1600 px image. Seek larger exact 8 SFF front and compatible rear photos. [Original front](https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109897/777426-B21_Front__98305.1742925841.jpg?c=2) · [Original rear](https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109899/777426-B21_Back__56674.1742925848.jpg?c=2) |
 
 ## Batch 02
 
