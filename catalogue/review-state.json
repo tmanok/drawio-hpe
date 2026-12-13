@@ -134,20 +134,57 @@
       "blocking_conditions": [
         {
           "configuration_id": "cfg-p-0164",
-          "reason": "Both checked gallery files are 1600 \u00d7 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos.",
+          "reason": "Both checked gallery files are 1600 \u00d7 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 \u00d7 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width.",
           "evidence_urls": [
             "https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg",
             "https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg",
-            "https://support.hpe.com/hpesc/public/api/document/c03351259#page=6"
+            "https://support.hpe.com/hpesc/public/api/document/c03351259#page=6",
+            "https://i.ebayimg.com/images/g/SowAAOSwZFJczKOw/s-l1600.webp",
+            "https://i.ebayimg.com/images/g/zpcAAOSwNXpczKPC/s-l1600.webp"
           ]
         },
         {
           "configuration_id": "cfg-p-0064",
-          "reason": "Serverworlds 777426-B21 original front and rear are 1600 \u00d7 1600 px files. Their foreground spans at most 1426 px front and 1390 px rear, below 1600 px across the actual face. The 2560w front endpoint also returns a 1600 px image. Seek larger exact 8 SFF front and compatible rear photos.",
+          "reason": "Serverworlds 777426-B21 original front and rear are 1600 \u00d7 1600 px files. Their foreground spans at most 1426 px front and 1390 px rear, below 1600 px across the actual face. The 2560w front endpoint also returns a 1600 px image. Seek larger exact 8 SFF front and compatible rear photos. The separate 2000 \u00d7 2000 px gallery files have wide margins. The oblique front and dual-PSU rear each span about 1180 px including the outer hardware. The alternate Minnesota Computers gallery is at most 1600 px across the whole image and shows a different single-PSU rear.",
           "evidence_urls": [
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109897/777426-B21_Front__98305.1742925841.jpg?c=2",
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109899/777426-B21_Back__56674.1742925848.jpg?c=2",
-            "https://support.hpe.com/hpesc/public/api/document/c04447808"
+            "https://support.hpe.com/hpesc/public/api/document/c04447808",
+            "https://www.piospartslap.de/media/image/product/18147/lg/hp-proliant-dl120-g9-gen9-2x-e5-2620-v4-4c-3ghz-32-gb-ram-8x-sff-p440-4g-no-hdd~2.jpg",
+            "https://www.piospartslap.de/media/image/product/18147/lg/hp-proliant-dl120-g9-gen9-2x-e5-2620-v4-4c-3ghz-32-gb-ram-8x-sff-p440-4g-no-hdd~3.jpg",
+            "https://i.ebayimg.com/images/g/E6wAAeSwsr5pwwBV/s-l1600.webp",
+            "https://i.ebayimg.com/images/g/zXIAAeSwQHtpwwBV/s-l1600.webp"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0168",
+          "reason": "The paired archive photos show the first-generation SCSI front and a compatible dual-PSU rear. The full frames are 750 \u00d7 292 and 750 \u00d7 294 px. Both faces still need larger native photos.",
+          "evidence_urls": [
+            "https://mcbia.com/auction/randy/HP-Proliant-DL560-1.jpg",
+            "https://mcbia.com/auction/randy/HP-Proliant-DL560-2.jpg"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0273",
+          "reason": "The Newegg rack-model front is 640 \u00d7 480 px. The existing separate tower gallery still falls below the required width. Both faces of a compatible configuration remain unresolved.",
+          "evidence_urls": [
+            "https://c1.neweggimages.com/ProductImageOriginal/59-105-107-01.jpg"
+          ]
+        },
+        {
+          "configuration_id": "cfg-r-0008",
+          "reason": "The newer Express Computer Systems originals are 1080 \u00d7 1080 px each. The annotated elevated views show the two-SFF front and dual-PSU rear but remain below the native face-width threshold.",
+          "evidence_urls": [
+            "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-fron-diagram.jpg?v=1692822579",
+            "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-back-diagram.jpg?v=1692822579"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0288",
+          "reason": "The Newegg source originals are 2304 \u00d7 1728 px with a wide white background. The front spans about 1020 px even with the open door. The rear is about 715 px across. Both actual tower faces fall below the width requirement.",
+          "evidence_urls": [
+            "https://c1.neweggimages.com/ProductImageOriginal/59-107-003-03.jpg",
+            "https://c1.neweggimages.com/ProductImageOriginal/59-107-003-09.jpg"
           ]
         }
       ],
