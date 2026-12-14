@@ -83,7 +83,7 @@
 <path d="M209.06 200h11.88M215 194.06v11.88" fill="none" stroke="#47515a" stroke-width="2.09"/>
 <circle cx="164" cy="152" r="31" fill="#4292b2" stroke="#c0d6de" stroke-width="3"/>
 <text x="164" y="157" fill="#19383e" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">460W</text>
-<path d="M99 141 Q163 127 230 142V162Q163 148 99 162Z" fill="#242426" stroke="#111214" stroke-width="2"/>
+<g><path d="M103 166H115V181Q115 193 128 196Q164 202 200 196Q214 193 214 181V166H227L231 185Q232 203 211 208Q164 215 117 208Q98 204 98 185Z" fill="#242426" stroke="#111214" stroke-width="2"/><path d="M102 179H112M218 179H227M129 200L126 205M151 203L150 208M177 203L178 208M202 200L205 205" fill="none" stroke="#444448" stroke-width="1.4"/></g>
 <circle cx="238" cy="123" r="9" fill="#14372e" stroke="#1c2020" stroke-width="2"/>
 <circle cx="237" cy="121" r="2" fill="#67877a" stroke="none"/>
 <rect x="255" y="110" width="69" height="93" rx="4" fill="#2b2d30" stroke="#181a1c"/>
@@ -120,7 +120,7 @@
 <path d="M209.06 326h11.88M215 320.06v11.88" fill="none" stroke="#47515a" stroke-width="2.09"/>
 <circle cx="164" cy="278" r="31" fill="#4292b2" stroke="#c0d6de" stroke-width="3"/>
 <text x="164" y="283" fill="#19383e" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">460W</text>
-<path d="M99 267 Q163 253 230 268V288Q163 274 99 288Z" fill="#242426" stroke="#111214" stroke-width="2"/>
+<g transform="translate(0 126)"><path d="M103 166H115V181Q115 193 128 196Q164 202 200 196Q214 193 214 181V166H227L231 185Q232 203 211 208Q164 215 117 208Q98 204 98 185Z" fill="#242426" stroke="#111214" stroke-width="2"/><path d="M102 179H112M218 179H227M129 200L126 205M151 203L150 208M177 203L178 208M202 200L205 205" fill="none" stroke="#444448" stroke-width="1.4"/></g>
 <circle cx="238" cy="249" r="9" fill="#14372e" stroke="#1c2020" stroke-width="2"/>
 <circle cx="237" cy="247" r="2" fill="#67877a" stroke="none"/>
 <rect x="255" y="236" width="69" height="93" rx="4" fill="#2b2d30" stroke="#181a1c"/>

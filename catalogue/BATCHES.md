@@ -9,7 +9,7 @@ Seed 20261208. Original ProLiant data-row order followed by related catalogue or
 | Batch | Pairs | Front | Rear | Complete | Review |
 |---|---:|---:|---:|---:|---|
 | PILOT | 1 | 1 | 1 | 1 | MANUALLY_ACCEPTED |
-| Batch 01 | 19 | 19 | 19 | 7 (IN_PROGRESS) | NOT_READY (0/5) |
+| Batch 01 | 19 | 19 | 19 | 7 (IN_PROGRESS) | Corrections pending independent verification (0/5) |
 | Batch 02 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 03 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 04 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
@@ -647,3 +647,11 @@ These 20 additional images support component identification and layout checks. P
 | cfg-p-0258 | ML310 G4 | ML | Tower / convertible rack |
 | cfg-p-0066 | DL140 G2 | DL | Rack |
 | cfg-p-0123 | DL360 Gen9 | DL | Rack |
+
+### Batch 01 corrections, December 14, 2026
+
+Updated the Apollo 4200 Gen10 left-ear drive maps and pull legend (B01-1213-A) and the latch and indicator on all 12 exposed LFF carriers (B01-1213-B). The [audit front photo](https://cdn.cs.1worldsync.com/c4/06/c406b6a5-4dbb-4f1e-97e6-464f59f33594.jpg) shows the pull legend and populated carriers. [HPE user guide p. 20](https://support.hpe.com/hpesc/public/api/document/a00061191en_us#page=20) confirms both sets of bay numbers. The right pull tab has no confirmed discrepancy in the handoff.
+
+The ML30 Gen9 rear now shows both 460 W handles lowered below the blue fan ratings (B01-1213-C). The [PSU close-up](https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4952.jpg) shows this position. The whole-rear photograph shows the handles raised. Both rendered comparisons and XML validation passed for the two corrected configurations. Live draw.io import remains unverified.
+
+All three findings await independent verification. Batch 01 is in progress with seven of 19 pairs. The library contains 16 shapes. See the [partial audit](reviews/batch-01/20261213T193822Z-partial-c16306f.md) and [correction fingerprints](review-state.json).

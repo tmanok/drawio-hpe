@@ -32,7 +32,7 @@ Original vector hardware elevations for diagrams.net (draw.io), made for physica
 | HPE ProLiant DL360 Gen11 (20 EDSFF) | [SVG](vector-sources/DL360-Gen11-20EDSFF-front.svg) | [SVG](vector-sources/DL360-Gen11-20EDSFF-rear.svg) | [Front XML](vector-sources/DL360-Gen11-20EDSFF-front.xml) · [Rear XML](vector-sources/DL360-Gen11-20EDSFF-rear.xml) |
 | HPE ProLiant DL525 Gen13 20 EDSFF | [SVG](vector-sources/DL525-Gen13-20EDSFF-front.svg) | [SVG](vector-sources/DL525-Gen13-20EDSFF-rear.svg) | [Front XML](vector-sources/DL525-Gen13-20EDSFF-front.xml) · [Rear XML](vector-sources/DL525-Gen13-20EDSFF-rear.xml) |
 
-Batch 01 is in progress with 7 of 19 queued pairs drawn. The combined library contains 16 shapes for eight physical configurations. [Sources and QA](vector-sources/PHOTO-REFERENCES.md)
+Batch 01 is in progress with 7 of 19 queued pairs drawn. The combined library contains 16 shapes for eight physical configurations. The Apollo 4200 Gen10 front and ML30 Gen9 rear corrections await independent verification. [Sources and QA](vector-sources/PHOTO-REFERENCES.md)
 
 ## Installation
 
