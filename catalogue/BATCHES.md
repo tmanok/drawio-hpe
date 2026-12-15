@@ -9,7 +9,7 @@ Seed 20261208. Original ProLiant data-row order followed by related catalogue or
 | Batch | Pairs | Front | Rear | Complete | Review |
 |---|---:|---:|---:|---:|---|
 | PILOT | 1 | 1 | 1 | 1 | MANUALLY_ACCEPTED |
-| Batch 01 | 19 | 19 | 19 | 7 (IN_PROGRESS) | Corrections pending independent verification (0/5) |
+| Batch 01 | 19 | 19 | 19 | 8 (IN_PROGRESS) | Corrections pending independent verification (0/5) |
 | Batch 02 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 03 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
 | Batch 04 | 19 | 19 | 19 | 0 | NOT_READY (0/5) |
@@ -178,6 +178,10 @@ Seven of 19 pairs are published. The table combines new photo checks with previo
 | DL560 G1 (cfg-p-0168) | [Excluded front](https://cdn11.bigcommerce.com/s-2mzfab8ce4/images/stencil/1280x1280/products/532761/539254/201201-001-201201-001__77294.1707324686.jpg?c=1) | The 750 px archive pair remains the matched reference. Exclude the 762 × 521 search result for 201201-001, identified as DL580 G2. |
 | ML350 G4p (cfg-p-0273) | [G4 rear](https://www.serveur-occasion.com/4936-large_default/serveur-hp-proliant-ml350-g4-1-x-xeon-35-rack-5u.jpg) | The 600 × 600 rear listing identifies G4. G4p compatibility is unconfirmed. Both matching G4p faces needed. |
 | Apollo sx40 (cfg-r-0008) | [Front and top](https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-main_1600x.jpg?v=1692822579) · [Rear](https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-back-diagram_800x.jpg?v=1692822579) | The 1080 × 1080 elevated view and 800 × 800 annotated rear lack the required width. Seek the two-SFF front and dual-supply rear. |
+
+### DL120 Gen9 production checkpoint, December 15, 2026
+
+The [eight-SFF front](https://c1.neweggimages.com/ProductImageOriginal/A4M5_1_2017080336964086.jpg) and [dual-input rear](https://retail.era.ca/cdn/shop/files/1790878126241-2026-10-01-12.03.27.jpg?v=1790878137) resolve the earlier evidence gap for cfg-p-0064. Both [elevations and evidence](../vector-sources/PHOTO-REFERENCES.md#dl120-gen9-8-sff) passed rendered production comparison and XML checks. Live import and independent review remain pending. Batch 01 has eight of 19 pairs published, 11 unfinished and 18 library shapes including the pilot.
 
 ## Batch 02
 

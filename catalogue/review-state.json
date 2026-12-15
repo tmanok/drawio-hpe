@@ -84,7 +84,8 @@
         "cfg-p-0010",
         "cfg-p-0233",
         "cfg-p-0126",
-        "cfg-p-0166"
+        "cfg-p-0166",
+        "cfg-p-0064"
       ],
       "artwork_revision": null,
       "artwork_fingerprints": {
@@ -92,7 +93,7 @@
         "vector-sources/DL580-Gen10-48SFF-rear.svg": "83ede65a5e608847a8867ad28677226dc033b9a7",
         "vector-sources/DL580-Gen10-48SFF-front.xml": "a1406e48e50599a1ba52a240eba98512ab521b98",
         "vector-sources/DL580-Gen10-48SFF-rear.xml": "1974da91ac6ba383b214c88d6b03d487c67ab2ff",
-        "vector-hq/HP-HPE-Library.xml": "2f87d00d1e478f9f8655562fbdcbd79359a3288d",
+        "vector-hq/HP-HPE-Library.xml": "d05532f4d7aa34f40c775cd3c604b2604244dae6",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.svg": "4aad19a32ab5ea77766abe9474a90e3fd99dad61",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.svg": "69328773bdfa35b00632d0b6ecd146076b135839",
         "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.xml": "5ed7b258125915ad5d0da9d728dd3b77e58b3aef",
@@ -116,7 +117,11 @@
         "vector-sources/DL525-Gen13-20EDSFF-front.svg": "dbe94fed442472ab3f37e9a197c04ac51cd5da71",
         "vector-sources/DL525-Gen13-20EDSFF-front.xml": "2e3b65a7a258aac810648a049a074beb04769746",
         "vector-sources/DL525-Gen13-20EDSFF-rear.svg": "2e6a50f4a50c7b6fdfc2d24cfd746098eac52e32",
-        "vector-sources/DL525-Gen13-20EDSFF-rear.xml": "e4ee1560ac5a3d9fc87badfecf0684495a401534"
+        "vector-sources/DL525-Gen13-20EDSFF-rear.xml": "e4ee1560ac5a3d9fc87badfecf0684495a401534",
+        "vector-sources/DL120-Gen9-8SFF-front.svg": "97867383e205de8536859599221e66efda2bec2d",
+        "vector-sources/DL120-Gen9-8SFF-rear.svg": "7f51a8d52a87b903e23ee209e6f5c83718625620",
+        "vector-sources/DL120-Gen9-8SFF-front.xml": "be99828f66520f59441fc2d23d79c3295392bd11",
+        "vector-sources/DL120-Gen9-8SFF-rear.xml": "2354399e8d0382180a770692a99782019d2e3e25"
       },
       "review_status": "BLOCKED",
       "reviews_completed": 0,
@@ -394,24 +399,6 @@
           ]
         },
         {
-          "configuration_id": "cfg-p-0064",
-          "reason": "Serverworlds 777426-B21 original front and rear are 1600 × 1600 px files. Their foreground spans at most 1426 px front and 1390 px rear, below 1600 px across the actual face. The 2560w front endpoint also returns a 1600 px image. Seek larger exact 8 SFF front and compatible rear photos. The separate 2000 × 2000 px gallery files have wide margins. The oblique front and dual-PSU rear each span about 1180 px including the outer hardware. The alternate Minnesota Computers gallery is at most 1600 px across the whole image and shows a different single-PSU rear. December 15 update. The 788091-S01 eight-SFF front clears the width requirement. The 5074 × 1500 original shows about 4890 px across the face, three paired columns at left, two lower carriers at right, a media bay and vertical USB. Seek a matching native dual-PSU rear. The 1600 × 1600 3PAR derivative has margins and option differences. The 2400 × 1800 four-LFF front has a different control layout. The 640 × 480 fixed-supply rear belongs to 777424-B21.",
-          "evidence_urls": [
-            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109897/777426-B21_Front__98305.1742925841.jpg?c=2",
-            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109899/777426-B21_Back__56674.1742925848.jpg?c=2",
-            "https://support.hpe.com/hpesc/public/api/document/c04447808",
-            "https://www.piospartslap.de/media/image/product/18147/lg/hp-proliant-dl120-g9-gen9-2x-e5-2620-v4-4c-3ghz-32-gb-ram-8x-sff-p440-4g-no-hdd~2.jpg",
-            "https://www.piospartslap.de/media/image/product/18147/lg/hp-proliant-dl120-g9-gen9-2x-e5-2620-v4-4c-3ghz-32-gb-ram-8x-sff-p440-4g-no-hdd~3.jpg",
-            "https://i.ebayimg.com/images/g/E6wAAeSwsr5pwwBV/s-l1600.webp",
-            "https://i.ebayimg.com/images/g/zXIAAeSwQHtpwwBV/s-l1600.webp",
-            "https://c1.neweggimages.com/ProductImageOriginal/A4M5_1_2017080336964086.jpg",
-            "https://www.newegg.com/hp-proliant-dl120-g9-788091-s01-rack/p/01N-01GG-00019",
-            "https://media.gekko-computer.de/images/Shop1600px/10008140_3.jpg",
-            "https://cdn.cs.1worldsync.com/e3/03/e3036d02-a8fe-4558-bd7c-e81b2151c898.jpg",
-            "https://c1.neweggimages.com/ProductImageOriginal/59-108-756-04.jpg"
-          ]
-        },
-        {
           "configuration_id": "cfg-p-0168",
           "reason": "The paired archive photos show the first-generation SCSI front and a compatible dual-PSU rear. The full frames are 750 × 292 and 750 × 294 px. Both faces still need larger native photos. December 15 update. The 750 px archive pair remains the matched reference. Exclude the 762 × 521 search result for 201201-001, identified as DL580 G2.",
           "evidence_urls": [
@@ -537,6 +524,40 @@
             "https://cdn.accentuate.io/8789546500408/-1701723062775/HPE-ProLiant-DL360-Gen11-Server-User-Guide-v1731101384704.pdf#page=25"
           ],
           "resolution": "Qualified manufacturer 20 EDSFF front, carrier drawing and compatible rear verified. Earlier 8 SFF front gap remains for that separate variant."
+        },
+        {
+          "configuration_id": "cfg-p-0064",
+          "reason": "Serverworlds 777426-B21 original front and rear are 1600 × 1600 px files. Their foreground spans at most 1426 px front and 1390 px rear, below 1600 px across the actual face. The 2560w front endpoint also returns a 1600 px image. Seek larger exact 8 SFF front and compatible rear photos. The separate 2000 × 2000 px gallery files have wide margins. The oblique front and dual-PSU rear each span about 1180 px including the outer hardware. The alternate Minnesota Computers gallery is at most 1600 px across the whole image and shows a different single-PSU rear. December 15 update. The 788091-S01 eight-SFF front clears the width requirement. The 5074 × 1500 original shows about 4890 px across the face, three paired columns at left, two lower carriers at right, a media bay and vertical USB. Seek a matching native dual-PSU rear. The 1600 × 1600 3PAR derivative has margins and option differences. The 2400 × 1800 four-LFF front has a different control layout. The 640 × 480 fixed-supply rear belongs to 777424-B21.",
+          "evidence_urls": [
+            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109897/777426-B21_Front__98305.1742925841.jpg?c=2",
+            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109899/777426-B21_Back__56674.1742925848.jpg?c=2",
+            "https://support.hpe.com/hpesc/public/api/document/c04447808",
+            "https://www.piospartslap.de/media/image/product/18147/lg/hp-proliant-dl120-g9-gen9-2x-e5-2620-v4-4c-3ghz-32-gb-ram-8x-sff-p440-4g-no-hdd~2.jpg",
+            "https://www.piospartslap.de/media/image/product/18147/lg/hp-proliant-dl120-g9-gen9-2x-e5-2620-v4-4c-3ghz-32-gb-ram-8x-sff-p440-4g-no-hdd~3.jpg",
+            "https://i.ebayimg.com/images/g/E6wAAeSwsr5pwwBV/s-l1600.webp",
+            "https://i.ebayimg.com/images/g/zXIAAeSwQHtpwwBV/s-l1600.webp",
+            "https://c1.neweggimages.com/ProductImageOriginal/A4M5_1_2017080336964086.jpg",
+            "https://www.newegg.com/hp-proliant-dl120-g9-788091-s01-rack/p/01N-01GG-00019",
+            "https://media.gekko-computer.de/images/Shop1600px/10008140_3.jpg",
+            "https://cdn.cs.1worldsync.com/e3/03/e3036d02-a8fe-4558-bd7c-e81b2151c898.jpg",
+            "https://c1.neweggimages.com/ProductImageOriginal/59-108-756-04.jpg"
+          ],
+          "resolved_date": "2026-12-15",
+          "replacement_evidence_urls": [
+            "https://c1.neweggimages.com/ProductImageOriginal/A4M5_1_2017080336964086.jpg",
+            "https://retail.era.ca/cdn/shop/files/1790878126241-2026-10-01-12.03.27.jpg?v=1790878137",
+            "https://retail.era.ca/cdn/shop/files/1790878126670-2026-10-01-12.03.27-2.jpg?v=1790878137",
+            "https://support.hpe.com/hpesc/public/api/document/c04447808",
+            "https://www.piospartslap.de/media/image/product/25485/lg/hp-dl120-dl160-g9-power-supply-backplane-2x-netzteile-p-n-814833-001-hstns-pl48-2.jpg",
+            "https://retail.era.ca/collections/servers/products/hpe-proliant-dl120-gen9-8x-sff-xeon-e5-2603-v3-16gb-ram-2x-500w-900w-psu",
+            "https://d68bu9da8k2nr.cloudfront.net/HP-744689-B21-1.jpg",
+            [
+              1,
+              "rear",
+              "https://media.gekko-computer.de/images/Shop1600px/10008140_3.jpg"
+            ]
+          ],
+          "resolution": "Matched eight-SFF front and dual-input rear clear the width requirement. Inkscape comparison and export checks passed. Independent audit pending."
         }
       ]
     },
