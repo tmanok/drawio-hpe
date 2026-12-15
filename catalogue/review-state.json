@@ -118,7 +118,7 @@
         "vector-sources/DL525-Gen13-20EDSFF-rear.svg": "2e6a50f4a50c7b6fdfc2d24cfd746098eac52e32",
         "vector-sources/DL525-Gen13-20EDSFF-rear.xml": "e4ee1560ac5a3d9fc87badfecf0684495a401534"
       },
-      "review_status": "AWAITING_REVIEW",
+      "review_status": "BLOCKED",
       "reviews_completed": 0,
       "last_synchronized_google_docs_counter": 0,
       "manual_review_request_labels": [],
@@ -177,10 +177,88 @@
           "new_count": 0,
           "counter_sync_status": "NOT_REQUIRED",
           "report_path": "catalogue/reviews/batch-01/20261213T193822Z-partial-c16306f.md"
+        },
+        {
+          "audit_id": "20261215T120121Z-partial-bd3253a",
+          "timestamp_utc": "2026-12-15T12:01:21Z",
+          "actor": "Independent reviewer",
+          "scope": "IN_PROGRESS revised faces; supplemental render and evidence triage for all published pairs",
+          "configuration_ids": [
+            "cfg-r-0004",
+            "cfg-p-0233"
+          ],
+          "reviewed_faces": [
+            {
+              "configuration_id": "cfg-r-0004",
+              "face": "front",
+              "svg": "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.svg",
+              "xml": "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.xml",
+              "svg_fingerprint": "4aad19a32ab5ea77766abe9474a90e3fd99dad61",
+              "xml_fingerprint": "5ed7b258125915ad5d0da9d728dd3b77e58b3aef",
+              "status": "BLOCKED",
+              "finding_ids": [
+                "B01-1213-A",
+                "B01-1213-B"
+              ],
+              "reason": "New exact-variant chassis view and new rack-ear/carrier detail remain below independent evidence thresholds."
+            },
+            {
+              "configuration_id": "cfg-p-0233",
+              "face": "rear",
+              "svg": "vector-sources/ML30-Gen9-4LFF-rear.svg",
+              "xml": "vector-sources/ML30-Gen9-4LFF-rear.xml",
+              "svg_fingerprint": "cc71769ed839193998f57fcb14a03d1b5f3ab9c9",
+              "xml_fingerprint": "14b7096f0e93b52f79c5d07c71435a97c4b5f3ba",
+              "status": "BLOCKED",
+              "verified_component_finding_ids": [
+                "B01-1213-C"
+              ],
+              "reason": "Verified handle correction via new compatible 460 W component photo. New full-chassis rear evidence lacks exact-variant and face-width coverage."
+            }
+          ],
+          "artwork_revision": "bd3253a301fba9ec356ff50e2c1b9b92c220540d",
+          "artwork_fingerprints": {
+            "vector-sources/DL580-Gen10-48SFF-front.svg": "9382b0c93dfcdbc51204a4c12c2cb0716653af76",
+            "vector-sources/DL580-Gen10-48SFF-rear.svg": "83ede65a5e608847a8867ad28677226dc033b9a7",
+            "vector-sources/DL580-Gen10-48SFF-front.xml": "a1406e48e50599a1ba52a240eba98512ab521b98",
+            "vector-sources/DL580-Gen10-48SFF-rear.xml": "1974da91ac6ba383b214c88d6b03d487c67ab2ff",
+            "vector-hq/HP-HPE-Library.xml": "2f87d00d1e478f9f8655562fbdcbd79359a3288d",
+            "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.svg": "4aad19a32ab5ea77766abe9474a90e3fd99dad61",
+            "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.svg": "69328773bdfa35b00632d0b6ecd146076b135839",
+            "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-front.xml": "5ed7b258125915ad5d0da9d728dd3b77e58b3aef",
+            "vector-sources/Apollo-4200-Gen10-24LFF-4RearLFF-rear.xml": "46e7c65b175b80c182862e903eaf4c020d3cbdc5",
+            "vector-sources/DL340-Gen12-12LFF-front.svg": "740a0065f9702477fe229ebc2f9e3d8316f7fce1",
+            "vector-sources/DL340-Gen12-12LFF-front.xml": "669e83b710dc085edc4b9074b7a688e6c51a37bc",
+            "vector-sources/DL340-Gen12-12LFF-rear.svg": "b2523451dd887e66163fb7679ae1060cb2b4218b",
+            "vector-sources/DL340-Gen12-12LFF-rear.xml": "3863a15556213f43c8e55d50ff888185d3a62796",
+            "vector-sources/BL25p-G1-2SCSI-front.svg": "300c612e45dbc67c2e79fa374e23ffbbf6aadc8d",
+            "vector-sources/BL25p-G1-2SCSI-front.xml": "862d4686916b13a96efc68a2b8dcf19748c20cdd",
+            "vector-sources/BL25p-G1-2SCSI-rear.svg": "5a458860f90d8ccf888d360c43be9ba521ce67d5",
+            "vector-sources/BL25p-G1-2SCSI-rear.xml": "d7a8266259dec23c505df0f9218c993639a69cec",
+            "vector-sources/ML30-Gen9-4LFF-front.svg": "3de3ddba9b42639c475b54e6cc5faf60d300cfa4",
+            "vector-sources/ML30-Gen9-4LFF-front.xml": "b9781567c9d777e11ae6c66175af98217e77bf45",
+            "vector-sources/ML30-Gen9-4LFF-rear.svg": "cc71769ed839193998f57fcb14a03d1b5f3ab9c9",
+            "vector-sources/ML30-Gen9-4LFF-rear.xml": "14b7096f0e93b52f79c5d07c71435a97c4b5f3ba",
+            "vector-sources/DL360-Gen11-20EDSFF-front.svg": "ca59519053d8ab4d03125e8814bbd2dd66645a4c",
+            "vector-sources/DL360-Gen11-20EDSFF-front.xml": "08fda8bf11bc5738d39c378c9ecbe22518f0fc78",
+            "vector-sources/DL360-Gen11-20EDSFF-rear.svg": "541b569aeb11d17284d2eb88e1294d271028e1aa",
+            "vector-sources/DL360-Gen11-20EDSFF-rear.xml": "79b27dbb27ec167ad94d3ccc48a1b8b5d532cfad",
+            "vector-sources/DL525-Gen13-20EDSFF-front.svg": "dbe94fed442472ab3f37e9a197c04ac51cd5da71",
+            "vector-sources/DL525-Gen13-20EDSFF-front.xml": "2e3b65a7a258aac810648a049a074beb04769746",
+            "vector-sources/DL525-Gen13-20EDSFF-rear.svg": "2e6a50f4a50c7b6fdfc2d24cfd746098eac52e32",
+            "vector-sources/DL525-Gen13-20EDSFF-rear.xml": "e4ee1560ac5a3d9fc87badfecf0684495a401534"
+          },
+          "outcome": "BLOCKED",
+          "evidence_status": "INCOMPLETE",
+          "previous_count": 0,
+          "new_count": 0,
+          "counter_sync_status": "NOT_REQUIRED",
+          "report_path": "catalogue/reviews/batch-01/20261215T120121Z-partial-bd3253a.md"
         }
       ],
       "review_report_paths": [
-        "catalogue/reviews/batch-01/20261213T193822Z-partial-c16306f.md"
+        "catalogue/reviews/batch-01/20261213T193822Z-partial-c16306f.md",
+        "catalogue/reviews/batch-01/20261215T120121Z-partial-bd3253a.md"
       ],
       "outstanding_discrepancies": [
         {
@@ -227,12 +305,21 @@
           "expected": "The black handle follows the lower rim, leaving the blue hub and full rating visible.",
           "proposed_correction": "Reshape both handles below the ratings. Preserve the socket, LED, latch, and both inlet anchors. Render at the same scale before and after.",
           "evidence_url": "https://blog.korphome.ru/wp-content/uploads/2016/08/ABC4952.jpg",
-          "status": "FIXED_PENDING_REVIEW",
+          "status": "VERIFIED",
           "severity": "medium",
           "confidence": "high",
           "audit_id": "20261213T193822Z-partial-c16306f",
           "corrected_svg_fingerprint": "cc71769ed839193998f57fcb14a03d1b5f3ab9c9",
-          "correction_record": "batch-01-corrections-2026-12-14"
+          "correction_record": "batch-01-corrections-2026-12-14",
+          "verified_audit_id": "20261215T120121Z-partial-bd3253a",
+          "verified_artwork_revision": "bd3253a301fba9ec356ff50e2c1b9b92c220540d",
+          "verified_svg_fingerprint": "cc71769ed839193998f57fcb14a03d1b5f3ab9c9",
+          "verification_scope": "460 W handles only. Full rear remains independently unverified.",
+          "verification_evidence_urls": [
+            "https://i.ebayimg.com/images/g/uVsAAOSw8Wti8gWx/s-l1600.jpg",
+            "https://i.ebayimg.com/images/g/DqYAAeSwEpVpdx5W/s-l1600.jpg",
+            "https://www.manualslib.com/manual/1282222/Hp-Proliant-Ml30-Gen9.html?page=18"
+          ]
         }
       ],
       "correction_commits": [
@@ -295,7 +382,7 @@
       "blocking_conditions": [
         {
           "configuration_id": "cfg-p-0164",
-          "reason": "Both checked gallery files are 1600 \u00d7 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 \u00d7 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width.",
+          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 × 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width.",
           "evidence_urls": [
             "https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg",
             "https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg",
@@ -306,7 +393,7 @@
         },
         {
           "configuration_id": "cfg-p-0064",
-          "reason": "Serverworlds 777426-B21 original front and rear are 1600 \u00d7 1600 px files. Their foreground spans at most 1426 px front and 1390 px rear, below 1600 px across the actual face. The 2560w front endpoint also returns a 1600 px image. Seek larger exact 8 SFF front and compatible rear photos. The separate 2000 \u00d7 2000 px gallery files have wide margins. The oblique front and dual-PSU rear each span about 1180 px including the outer hardware. The alternate Minnesota Computers gallery is at most 1600 px across the whole image and shows a different single-PSU rear.",
+          "reason": "Serverworlds 777426-B21 original front and rear are 1600 × 1600 px files. Their foreground spans at most 1426 px front and 1390 px rear, below 1600 px across the actual face. The 2560w front endpoint also returns a 1600 px image. Seek larger exact 8 SFF front and compatible rear photos. The separate 2000 × 2000 px gallery files have wide margins. The oblique front and dual-PSU rear each span about 1180 px including the outer hardware. The alternate Minnesota Computers gallery is at most 1600 px across the whole image and shows a different single-PSU rear.",
           "evidence_urls": [
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109897/777426-B21_Front__98305.1742925841.jpg?c=2",
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109899/777426-B21_Back__56674.1742925848.jpg?c=2",
@@ -319,7 +406,7 @@
         },
         {
           "configuration_id": "cfg-p-0168",
-          "reason": "The paired archive photos show the first-generation SCSI front and a compatible dual-PSU rear. The full frames are 750 \u00d7 292 and 750 \u00d7 294 px. Both faces still need larger native photos.",
+          "reason": "The paired archive photos show the first-generation SCSI front and a compatible dual-PSU rear. The full frames are 750 × 292 and 750 × 294 px. Both faces still need larger native photos.",
           "evidence_urls": [
             "https://mcbia.com/auction/randy/HP-Proliant-DL560-1.jpg",
             "https://mcbia.com/auction/randy/HP-Proliant-DL560-2.jpg"
@@ -327,14 +414,14 @@
         },
         {
           "configuration_id": "cfg-p-0273",
-          "reason": "The Newegg rack-model front is 640 \u00d7 480 px. The existing separate tower gallery still falls below the required width. Both faces of a compatible configuration remain unresolved.",
+          "reason": "The Newegg rack-model front is 640 × 480 px. The existing separate tower gallery still falls below the required width. Both faces of a compatible configuration remain unresolved.",
           "evidence_urls": [
             "https://c1.neweggimages.com/ProductImageOriginal/59-105-107-01.jpg"
           ]
         },
         {
           "configuration_id": "cfg-r-0008",
-          "reason": "The newer Express Computer Systems originals are 1080 \u00d7 1080 px each. The annotated elevated views show the two-SFF front and dual-PSU rear but remain below the native face-width threshold.",
+          "reason": "The newer Express Computer Systems originals are 1080 × 1080 px each. The annotated elevated views show the two-SFF front and dual-PSU rear but remain below the native face-width threshold.",
           "evidence_urls": [
             "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-fron-diagram.jpg?v=1692822579",
             "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-back-diagram.jpg?v=1692822579"
@@ -342,19 +429,19 @@
         },
         {
           "configuration_id": "cfg-p-0288",
-          "reason": "The Newegg source originals are 2304 \u00d7 1728 px with a wide white background. The front spans about 1020 px even with the open door. The rear is about 715 px across. Both actual tower faces fall below the width requirement.",
+          "reason": "The Newegg source originals are 2304 × 1728 px with a wide white background. The front spans about 1020 px even with the open door. The rear is about 715 px across. Both actual tower faces fall below the width requirement.",
           "evidence_urls": [
             "https://c1.neweggimages.com/ProductImageOriginal/59-107-003-03.jpg",
             "https://c1.neweggimages.com/ProductImageOriginal/59-107-003-09.jpg"
           ]
         }
       ],
-      "next_eligible_action": "VERIFY_CORRECTIONS_BEFORE_ADVANCEMENT",
+      "next_eligible_action": "CONTINUE_ELIGIBLE_BATCH_01_CONFIGURATIONS_AND_HOLD_BATCH_ADVANCEMENT_PENDING_INDEPENDENT_EVIDENCE",
       "artwork_revision_resolution": "The checkpoint commit that first records these exact blobs is the revision for this incomplete batch. artwork_revision remains null until there is a completed batch to audit.",
       "resolved_blocking_conditions": [
         {
           "configuration_id": "cfg-p-0233",
-          "reason": "The checked front/rear composite is 502 \u00d7 508 px total and the front bezel hides the carriers. Seek matched, bezel-off 4 LFF or 8 SFF imagery and a rear photo with a compatible PSU option.",
+          "reason": "The checked front/rear composite is 502 × 508 px total and the front bezel hides the carriers. Seek matched, bezel-off 4 LFF or 8 SFF imagery and a rear photo with a compatible PSU option.",
           "evidence_urls": [
             "https://cdn.shopify.com/s/files/1/0065/1906/2613/files/ML30_gen9_front-back.jpg?v=1587750570",
             "https://www.hpe.com/psnow/doc/c04834991.html"
@@ -373,7 +460,7 @@
         },
         {
           "configuration_id": "cfg-p-0126",
-          "reason": "A 2400 \u00d7 1800 1WorldSync rear image clears the width gate at about 2050 px and shows the NS204i-u, serial module and two 800 W PSUs. Its paired 2400 \u00d7 1800 front shows a bezel over the carriers. The Techbuyer CTO chassis image is 1100 \u00d7 1100 px. Seek a qualifying un-bezeled front and confirm the selected rear riser and boot option against it.",
+          "reason": "A 2400 × 1800 1WorldSync rear image clears the width gate at about 2050 px and shows the NS204i-u, serial module and two 800 W PSUs. Its paired 2400 × 1800 front shows a bezel over the carriers. The Techbuyer CTO chassis image is 1100 × 1100 px. Seek a qualifying un-bezeled front and confirm the selected rear riser and boot option against it.",
           "evidence_urls": [
             "https://cdn.cs.1worldsync.com/fa/4b/fa4ba49f-7680-443d-9ecc-fa554c0ad813.jpg",
             "https://cdn.cs.1worldsync.com/68/9f/689fc2ce-9150-4b3a-aabc-2f2425b2174f.jpg",
