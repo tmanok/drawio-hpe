@@ -382,18 +382,20 @@
       "blocking_conditions": [
         {
           "configuration_id": "cfg-p-0164",
-          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 × 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width.",
+          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 × 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width. December 15 update. The 1600 × 1600 rear shows stacked supplies and the second riser position covered on a 25 SFF unit. The 3840 × 1385 rendition shows 12 LFF bays. Neither establishes the requested 8 SFF pair.",
           "evidence_urls": [
             "https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg",
             "https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg",
             "https://support.hpe.com/hpesc/public/api/document/c03351259#page=6",
             "https://i.ebayimg.com/images/g/SowAAOSwZFJczKOw/s-l1600.webp",
-            "https://i.ebayimg.com/images/g/zpcAAOSwNXpczKPC/s-l1600.webp"
+            "https://i.ebayimg.com/images/g/zpcAAOSwNXpczKPC/s-l1600.webp",
+            "https://media.gekko-computer.de/images/Shop1600px/10009108_4.jpg",
+            "https://media.bechtle.com/is/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/fc820e7fef37483a84c72431a0b942c8?quality=75&version=0&x=3840"
           ]
         },
         {
           "configuration_id": "cfg-p-0064",
-          "reason": "Serverworlds 777426-B21 original front and rear are 1600 × 1600 px files. Their foreground spans at most 1426 px front and 1390 px rear, below 1600 px across the actual face. The 2560w front endpoint also returns a 1600 px image. Seek larger exact 8 SFF front and compatible rear photos. The separate 2000 × 2000 px gallery files have wide margins. The oblique front and dual-PSU rear each span about 1180 px including the outer hardware. The alternate Minnesota Computers gallery is at most 1600 px across the whole image and shows a different single-PSU rear.",
+          "reason": "Serverworlds 777426-B21 original front and rear are 1600 × 1600 px files. Their foreground spans at most 1426 px front and 1390 px rear, below 1600 px across the actual face. The 2560w front endpoint also returns a 1600 px image. Seek larger exact 8 SFF front and compatible rear photos. The separate 2000 × 2000 px gallery files have wide margins. The oblique front and dual-PSU rear each span about 1180 px including the outer hardware. The alternate Minnesota Computers gallery is at most 1600 px across the whole image and shows a different single-PSU rear. December 15 update. The 788091-S01 eight-SFF front clears the width requirement. The 5074 × 1500 original shows about 4890 px across the face, three paired columns at left, two lower carriers at right, a media bay and vertical USB. Seek a matching native dual-PSU rear. The 1600 × 1600 3PAR derivative has margins and option differences. The 2400 × 1800 four-LFF front has a different control layout. The 640 × 480 fixed-supply rear belongs to 777424-B21.",
           "evidence_urls": [
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109897/777426-B21_Front__98305.1742925841.jpg?c=2",
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/58623/109899/777426-B21_Back__56674.1742925848.jpg?c=2",
@@ -401,38 +403,98 @@
             "https://www.piospartslap.de/media/image/product/18147/lg/hp-proliant-dl120-g9-gen9-2x-e5-2620-v4-4c-3ghz-32-gb-ram-8x-sff-p440-4g-no-hdd~2.jpg",
             "https://www.piospartslap.de/media/image/product/18147/lg/hp-proliant-dl120-g9-gen9-2x-e5-2620-v4-4c-3ghz-32-gb-ram-8x-sff-p440-4g-no-hdd~3.jpg",
             "https://i.ebayimg.com/images/g/E6wAAeSwsr5pwwBV/s-l1600.webp",
-            "https://i.ebayimg.com/images/g/zXIAAeSwQHtpwwBV/s-l1600.webp"
+            "https://i.ebayimg.com/images/g/zXIAAeSwQHtpwwBV/s-l1600.webp",
+            "https://c1.neweggimages.com/ProductImageOriginal/A4M5_1_2017080336964086.jpg",
+            "https://www.newegg.com/hp-proliant-dl120-g9-788091-s01-rack/p/01N-01GG-00019",
+            "https://media.gekko-computer.de/images/Shop1600px/10008140_3.jpg",
+            "https://cdn.cs.1worldsync.com/e3/03/e3036d02-a8fe-4558-bd7c-e81b2151c898.jpg",
+            "https://c1.neweggimages.com/ProductImageOriginal/59-108-756-04.jpg"
           ]
         },
         {
           "configuration_id": "cfg-p-0168",
-          "reason": "The paired archive photos show the first-generation SCSI front and a compatible dual-PSU rear. The full frames are 750 × 292 and 750 × 294 px. Both faces still need larger native photos.",
+          "reason": "The paired archive photos show the first-generation SCSI front and a compatible dual-PSU rear. The full frames are 750 × 292 and 750 × 294 px. Both faces still need larger native photos. December 15 update. The 750 px archive pair remains the matched reference. Exclude the 762 × 521 search result for 201201-001, identified as DL580 G2.",
           "evidence_urls": [
             "https://mcbia.com/auction/randy/HP-Proliant-DL560-1.jpg",
-            "https://mcbia.com/auction/randy/HP-Proliant-DL560-2.jpg"
+            "https://mcbia.com/auction/randy/HP-Proliant-DL560-2.jpg",
+            "https://cdn11.bigcommerce.com/s-2mzfab8ce4/images/stencil/1280x1280/products/532761/539254/201201-001-201201-001__77294.1707324686.jpg?c=1"
           ]
         },
         {
           "configuration_id": "cfg-p-0273",
-          "reason": "The Newegg rack-model front is 640 × 480 px. The existing separate tower gallery still falls below the required width. Both faces of a compatible configuration remain unresolved.",
+          "reason": "The Newegg rack-model front is 640 × 480 px. The existing separate tower gallery still falls below the required width. Both faces of a compatible configuration remain unresolved. December 15 update. The 600 × 600 rear listing identifies G4. G4p compatibility is unconfirmed. Both matching G4p faces needed.",
           "evidence_urls": [
-            "https://c1.neweggimages.com/ProductImageOriginal/59-105-107-01.jpg"
+            "https://c1.neweggimages.com/ProductImageOriginal/59-105-107-01.jpg",
+            "https://www.serveur-occasion.com/4936-large_default/serveur-hp-proliant-ml350-g4-1-x-xeon-35-rack-5u.jpg"
           ]
         },
         {
           "configuration_id": "cfg-r-0008",
-          "reason": "The newer Express Computer Systems originals are 1080 × 1080 px each. The annotated elevated views show the two-SFF front and dual-PSU rear but remain below the native face-width threshold.",
+          "reason": "The newer Express Computer Systems originals are 1080 × 1080 px each. The annotated elevated views show the two-SFF front and dual-PSU rear but remain below the native face-width threshold. December 15 update. The 1080 × 1080 elevated view and 800 × 800 annotated rear lack the required width. Seek the two-SFF front and dual-supply rear.",
           "evidence_urls": [
             "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-fron-diagram.jpg?v=1692822579",
-            "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-back-diagram.jpg?v=1692822579"
+            "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-back-diagram.jpg?v=1692822579",
+            "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-main_1600x.jpg?v=1692822579",
+            "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-back-diagram_800x.jpg?v=1692822579"
           ]
         },
         {
           "configuration_id": "cfg-p-0288",
-          "reason": "The Newegg source originals are 2304 × 1728 px with a wide white background. The front spans about 1020 px even with the open door. The rear is about 715 px across. Both actual tower faces fall below the width requirement.",
+          "reason": "The Newegg source originals are 2304 × 1728 px with a wide white background. The front spans about 1020 px even with the open door. The rear is about 715 px across. Both actual tower faces fall below the width requirement. December 15 update. The angled tower view is 1920 × 1280. The entire foreground spans about 945 px including the side. Both faces needed.",
           "evidence_urls": [
             "https://c1.neweggimages.com/ProductImageOriginal/59-107-003-03.jpg",
-            "https://c1.neweggimages.com/ProductImageOriginal/59-107-003-09.jpg"
+            "https://c1.neweggimages.com/ProductImageOriginal/59-107-003-09.jpg",
+            "https://www.czech-server.cz/img.asp?stiid=26006"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0187",
+          "reason": "The 590480-B21 oblique front is 1280 × 1280. The 460 × 400 angled front and prior four-supply rear lack native face width. Both faces needed.",
+          "evidence_urls": [
+            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/1280x1280/products/58730/106693/DL_585_G7_Frontwhite1__73336.1724256914.jpg?c=2",
+            "https://www.itcreations.com/dist/landing/i/dl585g7/carousel/dl585g7-1.png",
+            "https://www.itcreations.com/dist/landing/i/dl585g7/carousel/dl585g7-3.png"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0265",
+          "reason": "The 353093-002 bezel-on front and rear are each 1280 × 1280. Need exposed drives and a matching rear at full width. Exclude the ML310 G1 rear returned in search.",
+          "evidence_urls": [
+            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/46084/63400/ML330_G3_Front__18042.1418947894.1280.1280__88622.1418948784.1280.1280__23364.1559657146.jpg?c=2",
+            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/46084/63402/ML330_G3_Back__58288.1418947903.1280.1280__70768.1418948784.1280.1280__76426.1559657151.jpg?c=2",
+            "https://support.hpe.com/hpesc/public/api/document/c04283012"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0037",
+          "reason": "The 600332-B21 horizontal blade and oblique midplane views are each 1000 × 1000. Need wider blade faces with visible connector orientation.",
+          "evidence_urls": [
+            "https://i.ebayimg.com/images/g/rjUAAOSwS7BexBN6/s-l1600.webp",
+            "https://i.ebayimg.com/images/g/QIoAAOSwiGBexBN7/s-l1600.webp",
+            "https://support.hpe.com/hpesc/public/api/document/c04123319"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0344",
+          "reason": "The loaded z6000 node I/O photo is 1600 × 649 including margins. Need both faces with the same node count and shared power hardware.",
+          "evidence_urls": [
+            "https://i.ebayimg.com/images/g/JIEAAOSwfcVULVVC/s-l1600.webp",
+            "https://support.hpe.com/hpesc/public/api/document/c04284493"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0305",
+          "reason": "The 1013 px QuickSpecs illustration lacks face detail. Search results show enclosure hardware. Need both cartridge faces including the midplane interface.",
+          "evidence_urls": [
+            "https://support.hpe.com/hpesc/public/api/document/c04384060"
+          ]
+        },
+        {
+          "configuration_id": "cfg-p-0370",
+          "reason": "The 623 × 483 QuickSpecs illustration and 640 × 480 product image lack node face detail. Need both node faces. Exclude generic tray diagrams.",
+          "evidence_urls": [
+            "https://support.hpe.com/hpesc/public/api/document/c05211228",
+            "https://www.karma-group.ru/upload/iblock/485/HPE-PROLIANT-XL260A-GEN9.webp"
           ]
         }
       ],
