@@ -259,11 +259,69 @@
           "new_count": 0,
           "counter_sync_status": "NOT_REQUIRED",
           "report_path": "catalogue/reviews/batch-01/20261215T120121Z-partial-bd3253a.md"
+        },
+        {
+          "audit_id": "20261216T120257Z-partial-44349ed",
+          "timestamp_utc": "2026-12-16T12:02:57Z",
+          "actor": "Independent reviewer",
+          "scope": "IN_PROGRESS new published faces",
+          "configuration_ids": [
+            "cfg-p-0064"
+          ],
+          "reviewed_faces": [
+            {
+              "configuration_id": "cfg-p-0064",
+              "face": "front",
+              "svg": "vector-sources/DL120-Gen9-8SFF-front.svg",
+              "xml": "vector-sources/DL120-Gen9-8SFF-front.xml",
+              "svg_fingerprint": "97867383e205de8536859599221e66efda2bec2d",
+              "xml_fingerprint": "be99828f66520f59441fc2d23d79c3295392bd11",
+              "status": "BLOCKED",
+              "reason": "New independent exact-layout populated front is about 1045 px across. Seek a 1600+ px native populated face.",
+              "evidence_urls": [
+                "https://expresscomputersystems.com/cdn/shop/products/4496313909333_1.resize-low_2000x.jpg?v=1668201632",
+                "https://www.piospartslap.de/media/image/product/18147/lg/hp-proliant-dl120-g9-gen9-2x-e5-2620-v4-4c-3ghz-32-gb-ram-8x-sff-p440-4g-no-hdd~2.jpg",
+                "https://h50146.www5.hpe.com/directplus_ent/library/old_pdfs_servers/dl120gen9.pdf#page=44"
+              ],
+              "finding_ids": []
+            },
+            {
+              "configuration_id": "cfg-p-0064",
+              "face": "rear",
+              "svg": "vector-sources/DL120-Gen9-8SFF-rear.svg",
+              "xml": "vector-sources/DL120-Gen9-8SFF-rear.xml",
+              "svg_fingerprint": "7f51a8d52a87b903e23ee209e6f5c83718625620",
+              "xml_fingerprint": "2354399e8d0382180a770692a99782019d2e3e25",
+              "status": "BLOCKED",
+              "reason": "New compatible dual-input rear is about 1170 px across and has a broad filler over slots 2/3. Seek a 1600+ px native rear with the chosen three positions and dual 744689-B21 inputs.",
+              "evidence_urls": [
+                "https://www.piospartslap.de/media/image/product/18147/lg/hp-proliant-dl120-g9-gen9-2x-e5-2620-v4-4c-3ghz-32-gb-ram-8x-sff-p440-4g-no-hdd~3.jpg",
+                "https://h50146.www5.hpe.com/directplus_ent/library/old_pdfs_servers/dl120gen9.pdf#page=44",
+                "https://cdn11.bigcommerce.com/s-qfzamxn9kz/images/stencil/1280x1280/products/286992/486476/HP_754376-001_745710-202_743907-002_HSTNS-PL48-A_744689-B21_-_900W_Gold_AC_Power_Supply_for_DL180_ML150_Gen9_G9_2__07003.1680916078.jpg?c=2"
+              ],
+              "finding_ids": []
+            }
+          ],
+          "artwork_revision": "44349ed9692d97972d8058ff22f3041c932ccf16",
+          "artwork_fingerprints": {
+            "vector-sources/DL120-Gen9-8SFF-front.svg": "97867383e205de8536859599221e66efda2bec2d",
+            "vector-sources/DL120-Gen9-8SFF-front.xml": "be99828f66520f59441fc2d23d79c3295392bd11",
+            "vector-sources/DL120-Gen9-8SFF-rear.svg": "7f51a8d52a87b903e23ee209e6f5c83718625620",
+            "vector-sources/DL120-Gen9-8SFF-rear.xml": "2354399e8d0382180a770692a99782019d2e3e25",
+            "vector-hq/HP-HPE-Library.xml": "d05532f4d7aa34f40c775cd3c604b2604244dae6"
+          },
+          "outcome": "BLOCKED",
+          "evidence_status": "INCOMPLETE",
+          "previous_count": 0,
+          "new_count": 0,
+          "counter_sync_status": "NOT_REQUIRED",
+          "report_path": "catalogue/reviews/batch-01/20261216T120257Z-partial-44349ed.md"
         }
       ],
       "review_report_paths": [
         "catalogue/reviews/batch-01/20261213T193822Z-partial-c16306f.md",
-        "catalogue/reviews/batch-01/20261215T120121Z-partial-bd3253a.md"
+        "catalogue/reviews/batch-01/20261215T120121Z-partial-bd3253a.md",
+        "catalogue/reviews/batch-01/20261216T120257Z-partial-44349ed.md"
       ],
       "outstanding_discrepancies": [
         {
