@@ -183,6 +183,16 @@ Seven of 19 pairs are published. The table combines new photo checks with previo
 
 The [eight-SFF front](https://c1.neweggimages.com/ProductImageOriginal/A4M5_1_2017080336964086.jpg) and [dual-input rear](https://retail.era.ca/cdn/shop/files/1790878126241-2026-10-01-12.03.27.jpg?v=1790878137) resolve the earlier evidence gap for cfg-p-0064. Both [elevations and evidence](../vector-sources/PHOTO-REFERENCES.md#dl120-gen9-8-sff) passed rendered production comparison and XML checks. Live import and independent review remain pending. Batch 01 has eight of 19 pairs published, 11 unfinished and 18 library shapes including the pilot.
 
+### December 16 evidence checkpoint
+
+Batch 01 has 8 of 19 published pairs. Three unfinished configurations remain blocked after direct photo inspection. The independent report still holds Batch 02.
+
+| Configuration | Evidence gap | Photos |
+|---|---|---|
+| DL385p Gen8 8 SFF (`cfg-p-0164`) | ServerOrbit's populated 8 SFF front and oblique dual-PSU rear are each 800 × 800 px. The Express 1080 × 1080 comparison sheet also shows the 8 SFF front, but the rear panel shows one installed PSU and one blank. Neither gallery meets the 1600 px actual-face gate. | [Photo 1](https://serverorbit.com/images/detailed/289/HPE-703931-001-Ethernet-Proliant-DL385P-Server.jpg) · [Photo 2](https://serverorbit.com/images/detailed/289/HPE-703931-001-Proliant-DL385P-Hot-plug-Server.jpg) · [Photo 3](https://expresscomputersystems.com/cdn/shop/products/4496312467541_2.resize-low.jpg?v=1668201585) |
+| DL585 G7 (`cfg-p-0187`) | The matched ServerWorlds 653746-001 gallery originals are 1280 × 1280 px each, including the blue surround. The rear has two installed power supplies and two empty positions. Both faces remain below the actual-face gate. | [Photo 1](https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/45456/61029/DL585_G7_Front__63473.1447794387.jpg?c=2) · [Photo 2](https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/45456/61032/DL585_G7_Back__47607.1447794389.jpg?c=2) |
+| BL620c G7 (`cfg-p-0037`) | The additional oblique front and side/top gallery images for 600332-B21 are 1000 × 1000 px. The side/top view is useful for orientation only. No additional full midplane elevation qualifies. | [Photo 1](https://i.ebayimg.com/images/g/9ysAAOSwopNexBN6/s-l1600.webp) · [Photo 2](https://i.ebayimg.com/images/g/4vsAAOSw58ZexBN6/s-l1600.webp) · [Photo 3](https://i.ebayimg.com/images/g/8hsAAOSwp49exBN7/s-l1600.webp) |
+
 ## Batch 02
 
 | ID | Candidate | Family | Form factor |

@@ -445,7 +445,7 @@
       "blocking_conditions": [
         {
           "configuration_id": "cfg-p-0164",
-          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 × 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width. December 15 update. The 1600 × 1600 rear shows stacked supplies and the second riser position covered on a 25 SFF unit. The 3840 × 1385 rendition shows 12 LFF bays. Neither establishes the requested 8 SFF pair.",
+          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 × 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width. December 15 update. The 1600 × 1600 rear shows stacked supplies and the second riser position covered on a 25 SFF unit. The 3840 × 1385 rendition shows 12 LFF bays. Neither establishes the requested 8 SFF pair. December 16 update. ServerOrbit's populated 8 SFF front and oblique dual-PSU rear are each 800 × 800 px. The Express 1080 × 1080 comparison sheet also shows the 8 SFF front, but the rear panel shows one installed PSU and one blank. Neither gallery meets the 1600 px actual-face gate.",
           "evidence_urls": [
             "https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg",
             "https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg",
@@ -453,7 +453,10 @@
             "https://i.ebayimg.com/images/g/SowAAOSwZFJczKOw/s-l1600.webp",
             "https://i.ebayimg.com/images/g/zpcAAOSwNXpczKPC/s-l1600.webp",
             "https://media.gekko-computer.de/images/Shop1600px/10009108_4.jpg",
-            "https://media.bechtle.com/is/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/fc820e7fef37483a84c72431a0b942c8?quality=75&version=0&x=3840"
+            "https://media.bechtle.com/is/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/fc820e7fef37483a84c72431a0b942c8?quality=75&version=0&x=3840",
+            "https://serverorbit.com/images/detailed/289/HPE-703931-001-Ethernet-Proliant-DL385P-Server.jpg",
+            "https://serverorbit.com/images/detailed/289/HPE-703931-001-Proliant-DL385P-Hot-plug-Server.jpg",
+            "https://expresscomputersystems.com/cdn/shop/products/4496312467541_2.resize-low.jpg?v=1668201585"
           ]
         },
         {
@@ -494,11 +497,13 @@
         },
         {
           "configuration_id": "cfg-p-0187",
-          "reason": "The 590480-B21 oblique front is 1280 × 1280. The 460 × 400 angled front and prior four-supply rear lack native face width. Both faces needed.",
+          "reason": "The 590480-B21 oblique front is 1280 × 1280. The 460 × 400 angled front and prior four-supply rear lack native face width. Both faces needed. December 16 update. The matched ServerWorlds 653746-001 gallery originals are 1280 × 1280 px each, including the blue surround. The rear has two installed power supplies and two empty positions. Both faces remain below the actual-face gate.",
           "evidence_urls": [
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/1280x1280/products/58730/106693/DL_585_G7_Frontwhite1__73336.1724256914.jpg?c=2",
             "https://www.itcreations.com/dist/landing/i/dl585g7/carousel/dl585g7-1.png",
-            "https://www.itcreations.com/dist/landing/i/dl585g7/carousel/dl585g7-3.png"
+            "https://www.itcreations.com/dist/landing/i/dl585g7/carousel/dl585g7-3.png",
+            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/45456/61029/DL585_G7_Front__63473.1447794387.jpg?c=2",
+            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/45456/61032/DL585_G7_Back__47607.1447794389.jpg?c=2"
           ]
         },
         {
@@ -512,11 +517,14 @@
         },
         {
           "configuration_id": "cfg-p-0037",
-          "reason": "The 600332-B21 horizontal blade and oblique midplane views are each 1000 × 1000. Need wider blade faces with visible connector orientation.",
+          "reason": "The 600332-B21 horizontal blade and oblique midplane views are each 1000 × 1000. Need wider blade faces with visible connector orientation. December 16 update. The additional oblique front and side/top gallery images for 600332-B21 are 1000 × 1000 px. The side/top view is useful for orientation only. No additional full midplane elevation qualifies.",
           "evidence_urls": [
             "https://i.ebayimg.com/images/g/rjUAAOSwS7BexBN6/s-l1600.webp",
             "https://i.ebayimg.com/images/g/QIoAAOSwiGBexBN7/s-l1600.webp",
-            "https://support.hpe.com/hpesc/public/api/document/c04123319"
+            "https://support.hpe.com/hpesc/public/api/document/c04123319",
+            "https://i.ebayimg.com/images/g/9ysAAOSwopNexBN6/s-l1600.webp",
+            "https://i.ebayimg.com/images/g/4vsAAOSw58ZexBN6/s-l1600.webp",
+            "https://i.ebayimg.com/images/g/8hsAAOSwp49exBN7/s-l1600.webp"
           ]
         },
         {
