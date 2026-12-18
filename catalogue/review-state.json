@@ -445,7 +445,7 @@
       "blocking_conditions": [
         {
           "configuration_id": "cfg-p-0164",
-          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 × 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width. December 15 update. The 1600 × 1600 rear shows stacked supplies and the second riser position covered on a 25 SFF unit. The 3840 × 1385 rendition shows 12 LFF bays. Neither establishes the requested 8 SFF pair. December 16 update. ServerOrbit's populated 8 SFF front and oblique dual-PSU rear are each 800 × 800 px. The Express 1080 × 1080 comparison sheet also shows the 8 SFF front, but the rear panel shows one installed PSU and one blank. Neither gallery meets the 1600 px actual-face gate.",
+          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 × 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width. December 15 update. The 1600 × 1600 rear shows stacked supplies and the second riser position covered on a 25 SFF unit. The 3840 × 1385 rendition shows 12 LFF bays. Neither establishes the requested 8 SFF pair. December 16 update. ServerOrbit's populated 8 SFF front and oblique dual-PSU rear are each 800 × 800 px. The Express 1080 × 1080 comparison sheet also shows the 8 SFF front, but the rear panel shows one installed PSU and one blank. Neither gallery meets the 1600 px actual-face gate. December 18 update. Cyberpuerta's 703931-001 image is an elevated populated 8 SFF front, 400 × 400 px. The service guide's 8 SFF and rear reference images are 675 px wide. The Gekko gallery still delivers 1600 × 1600 px frames with margins. Obtain larger exact-model photos of both faces.",
           "evidence_urls": [
             "https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg",
             "https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg",
@@ -456,7 +456,9 @@
             "https://media.bechtle.com/is/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/fc820e7fef37483a84c72431a0b942c8?quality=75&version=0&x=3840",
             "https://serverorbit.com/images/detailed/289/HPE-703931-001-Ethernet-Proliant-DL385P-Server.jpg",
             "https://serverorbit.com/images/detailed/289/HPE-703931-001-Proliant-DL385P-Hot-plug-Server.jpg",
-            "https://expresscomputersystems.com/cdn/shop/products/4496312467541_2.resize-low.jpg?v=1668201585"
+            "https://expresscomputersystems.com/cdn/shop/products/4496312467541_2.resize-low.jpg?v=1668201585",
+            "https://www.cyberpuerta.mx/img/product/XL/CP-HP-703931-001-1.jpg",
+            "https://images10.newegg.com/User-Manual/User_Manual_59-108-101.pdf#page=81"
           ]
         },
         {
@@ -478,32 +480,38 @@
         },
         {
           "configuration_id": "cfg-r-0008",
-          "reason": "The newer Express Computer Systems originals are 1080 × 1080 px each. The annotated elevated views show the two-SFF front and dual-PSU rear but remain below the native face-width threshold. December 15 update. The 1080 × 1080 elevated view and 800 × 800 annotated rear lack the required width. Seek the two-SFF front and dual-supply rear.",
+          "reason": "The newer Express Computer Systems originals are 1080 × 1080 px each. The annotated elevated views show the two-SFF front and dual-PSU rear but remain below the native face-width threshold. December 15 update. The 1080 × 1080 elevated view and 800 × 800 annotated rear lack the required width. Seek the two-SFF front and dual-supply rear. December 18 update. The Express open-top 2 SFF photo is 1080 × 1080 px and oblique. HPE QuickSpecs show the populated two-carrier front and dual-PSU rear in elevated annotated photographs embedded at 901 × 283 px and 901 × 356 px respectively. Both faces remain below the native gate.",
           "evidence_urls": [
             "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-fron-diagram.jpg?v=1692822579",
             "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-back-diagram.jpg?v=1692822579",
             "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-main_1600x.jpg?v=1692822579",
-            "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-back-diagram_800x.jpg?v=1692822579"
+            "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-back-diagram_800x.jpg?v=1692822579",
+            "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-main.jpg?v=1692822579",
+            "https://media.bsi.uk.com/pdf/quickspecs/hpe/sx40.pdf#page=1",
+            "https://media.bsi.uk.com/pdf/quickspecs/hpe/sx40.pdf#page=2"
           ]
         },
         {
           "configuration_id": "cfg-p-0288",
-          "reason": "The Newegg source originals are 2304 × 1728 px with a wide white background. The front spans about 1020 px even with the open door. The rear is about 715 px across. Both actual tower faces fall below the width requirement. December 15 update. The angled tower view is 1920 × 1280. The entire foreground spans about 945 px including the side. Both faces needed.",
+          "reason": "The Newegg source originals are 2304 × 1728 px with a wide white background. The front spans about 1020 px even with the open door. The rear is about 715 px across. Both actual tower faces fall below the width requirement. December 15 update. The angled tower view is 1920 × 1280. The entire foreground spans about 945 px including the side. Both faces needed. December 18 update. The Hoople gallery front is a populated straight-on rack orientation with the door absent. The 1600 × 1144 px file has under 1580 px across the foreground and does not supply a matching rear. The tower and rack orientations should be identified before selecting a matched pair.",
           "evidence_urls": [
             "https://c1.neweggimages.com/ProductImageOriginal/59-107-003-03.jpg",
             "https://c1.neweggimages.com/ProductImageOriginal/59-107-003-09.jpg",
-            "https://www.czech-server.cz/img.asp?stiid=26006"
+            "https://www.czech-server.cz/img.asp?stiid=26006",
+            "https://documents.hoopesolutions.com/uploads/photo-20241209VsaowiuiKCwwrNEqpohD151731.jpg"
           ]
         },
         {
           "configuration_id": "cfg-p-0187",
-          "reason": "The 590480-B21 oblique front is 1280 × 1280. The 460 × 400 angled front and prior four-supply rear lack native face width. Both faces needed. December 16 update. The matched ServerWorlds 653746-001 gallery originals are 1280 × 1280 px each, including the blue surround. The rear has two installed power supplies and two empty positions. Both faces remain below the actual-face gate.",
+          "reason": "The 590480-B21 oblique front is 1280 × 1280. The 460 × 400 angled front and prior four-supply rear lack native face width. Both faces needed. December 16 update. The matched ServerWorlds 653746-001 gallery originals are 1280 × 1280 px each, including the blue surround. The rear has two installed power supplies and two empty positions. Both faces remain below the actual-face gate. December 18 update. The Newegg populated front is 640 × 480 px. The elevated eBay rear is 1600 × 1067 px, with the full server under 1260 px wide and all four PSU openings vacant. Both faces still need wider photos and the rear needs installed-PSU detail.",
           "evidence_urls": [
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/1280x1280/products/58730/106693/DL_585_G7_Frontwhite1__73336.1724256914.jpg?c=2",
             "https://www.itcreations.com/dist/landing/i/dl585g7/carousel/dl585g7-1.png",
             "https://www.itcreations.com/dist/landing/i/dl585g7/carousel/dl585g7-3.png",
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/45456/61029/DL585_G7_Front__63473.1447794387.jpg?c=2",
-            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/45456/61032/DL585_G7_Back__47607.1447794389.jpg?c=2"
+            "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/45456/61032/DL585_G7_Back__47607.1447794389.jpg?c=2",
+            "https://c1.neweggimages.com/ProductImageOriginal/59-107-137-02.jpg",
+            "https://i.ebayimg.com/images/g/rOwAAOSw5vljNHTv/s-l1600.jpg"
           ]
         },
         {

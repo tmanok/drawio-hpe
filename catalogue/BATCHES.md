@@ -193,6 +193,17 @@ Batch 01 has 8 of 19 published pairs. Three unfinished configurations remain blo
 | DL585 G7 (`cfg-p-0187`) | The matched ServerWorlds 653746-001 gallery originals are 1280 × 1280 px each, including the blue surround. The rear has two installed power supplies and two empty positions. Both faces remain below the actual-face gate. | [Photo 1](https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/45456/61029/DL585_G7_Front__63473.1447794387.jpg?c=2) · [Photo 2](https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/45456/61032/DL585_G7_Back__47607.1447794389.jpg?c=2) |
 | BL620c G7 (`cfg-p-0037`) | The additional oblique front and side/top gallery images for 600332-B21 are 1000 × 1000 px. The side/top view is useful for orientation only. No additional full midplane elevation qualifies. | [Photo 1](https://i.ebayimg.com/images/g/9ysAAOSwopNexBN6/s-l1600.webp) · [Photo 2](https://i.ebayimg.com/images/g/4vsAAOSw58ZexBN6/s-l1600.webp) · [Photo 3](https://i.ebayimg.com/images/g/8hsAAOSwp49exBN7/s-l1600.webp) |
 
+### December 18 evidence checkpoint
+
+Batch 01 has 8 of 19 published pairs. The four configurations below still lack qualifying front and rear photo coverage. The two Apollo 4200 Gen10 front corrections remain pending independent verification. Batch 02 remains on hold.
+
+| Configuration | Evidence gap | Sources |
+|---|---|---|
+| DL385p Gen8 8 SFF (`cfg-p-0164`) | Cyberpuerta's 703931-001 image is an elevated populated 8 SFF front, 400 × 400 px. The service guide's 8 SFF and rear reference images are 675 px wide. The Gekko gallery still delivers 1600 × 1600 px frames with margins. Obtain larger exact-model photos of both faces. | [Front photo](https://www.cyberpuerta.mx/img/product/XL/CP-HP-703931-001-1.jpg) · [Service guide](https://images10.newegg.com/User-Manual/User_Manual_59-108-101.pdf#page=81) |
+| DL585 G7 (`cfg-p-0187`) | The Newegg populated front is 640 × 480 px. The elevated eBay rear is 1600 × 1067 px, with the full server under 1260 px wide and all four PSU openings vacant. Both faces still need wider photos and the rear needs installed-PSU detail. | [Front photo](https://c1.neweggimages.com/ProductImageOriginal/59-107-137-02.jpg) · [Rear photo](https://i.ebayimg.com/images/g/rOwAAOSw5vljNHTv/s-l1600.jpg) |
+| ML370 G6 (`cfg-p-0288`) | The Hoople gallery front is a populated straight-on rack orientation with the door absent. The 1600 × 1144 px file has under 1580 px across the foreground and does not supply a matching rear. The tower and rack orientations should be identified before selecting a matched pair. | [Rack front photo](https://documents.hoopesolutions.com/uploads/photo-20241209VsaowiuiKCwwrNEqpohD151731.jpg) |
+| Apollo sx40 2 SFF (`cfg-r-0008`) | The Express open-top 2 SFF photo is 1080 × 1080 px and oblique. HPE QuickSpecs show the populated two-carrier front and dual-PSU rear in elevated annotated photographs embedded at 901 × 283 px and 901 × 356 px respectively. Both faces remain below the native gate. | [Open-top front photo](https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-main.jpg?v=1692822579) · [QuickSpecs front](https://media.bsi.uk.com/pdf/quickspecs/hpe/sx40.pdf#page=1) · [QuickSpecs rear](https://media.bsi.uk.com/pdf/quickspecs/hpe/sx40.pdf#page=2) |
+
 ## Batch 02
 
 | ID | Candidate | Family | Form factor |
