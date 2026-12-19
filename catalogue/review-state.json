@@ -445,7 +445,7 @@
       "blocking_conditions": [
         {
           "configuration_id": "cfg-p-0164",
-          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 × 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width. December 15 update. The 1600 × 1600 rear shows stacked supplies and the second riser position covered on a 25 SFF unit. The 3840 × 1385 rendition shows 12 LFF bays. Neither establishes the requested 8 SFF pair. December 16 update. ServerOrbit's populated 8 SFF front and oblique dual-PSU rear are each 800 × 800 px. The Express 1080 × 1080 comparison sheet also shows the 8 SFF front, but the rear panel shows one installed PSU and one blank. Neither gallery meets the 1600 px actual-face gate. December 18 update. Cyberpuerta's 703931-001 image is an elevated populated 8 SFF front, 400 × 400 px. The service guide's 8 SFF and rear reference images are 675 px wide. The Gekko gallery still delivers 1600 × 1600 px frames with margins. Obtain larger exact-model photos of both faces.",
+          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 × 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width. December 15 update. The 1600 × 1600 rear shows stacked supplies and the second riser position covered on a 25 SFF unit. The 3840 × 1385 rendition shows 12 LFF bays. Neither establishes the requested 8 SFF pair. December 16 update. ServerOrbit's populated 8 SFF front and oblique dual-PSU rear are each 800 × 800 px. The Express 1080 × 1080 comparison sheet also shows the 8 SFF front, but the rear panel shows one installed PSU and one blank. Neither gallery meets the 1600 px actual-face gate. December 18 update. Cyberpuerta's 703931-001 image is an elevated populated 8 SFF front, 400 × 400 px. The service guide's 8 SFF and rear reference images are 675 px wide. The Gekko gallery still delivers 1600 × 1600 px frames with margins. Obtain larger exact-model photos of both faces. December 19 update. The Ricardo front composite (713 × 750 px) includes a populated eight-SFF view below the bezel-on view. Its separate rear (1000 × 531 px) shows both supplies and both slot banks, with installed add-in cards. Both views are elevated and below the actual-face width minimum. The Newegg 703931-001 original is 640 × 480 px with the security bezel fitted. HPE QuickSpecs identify 653203-B21 as the 8 SFF CTO and document the optional second riser. Both faces still need wider photographs.",
           "evidence_urls": [
             "https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg",
             "https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg",
@@ -458,24 +458,32 @@
             "https://serverorbit.com/images/detailed/289/HPE-703931-001-Proliant-DL385P-Hot-plug-Server.jpg",
             "https://expresscomputersystems.com/cdn/shop/products/4496312467541_2.resize-low.jpg?v=1668201585",
             "https://www.cyberpuerta.mx/img/product/XL/CP-HP-703931-001-1.jpg",
-            "https://images10.newegg.com/User-Manual/User_Manual_59-108-101.pdf#page=81"
+            "https://images10.newegg.com/User-Manual/User_Manual_59-108-101.pdf#page=81",
+            "https://img.ricardostatic.ch/images/c55535ac-fce7-48f5-8c92-dc464109f7b1/t_1000x750/hp-proliant-dl385p-gen8-super-homelab",
+            "https://img.ricardostatic.ch/images/1d0c9823-9691-4329-ad2f-f04173f45a91/t_1000x750/hp-proliant-dl385p-gen8-super-homelab",
+            "https://c1.neweggimages.com/ProductImageOriginal/59-108-021-03.jpg",
+            "https://www.hpe.com/psnow/doc/c04222529.pdf#page=19"
           ]
         },
         {
           "configuration_id": "cfg-p-0168",
-          "reason": "The paired archive photos show the first-generation SCSI front and a compatible dual-PSU rear. The full frames are 750 × 292 and 750 × 294 px. Both faces still need larger native photos. December 15 update. The 750 px archive pair remains the matched reference. Exclude the 762 × 521 search result for 201201-001, identified as DL580 G2.",
+          "reason": "The paired archive photos show the first-generation SCSI front and a compatible dual-PSU rear. The full frames are 750 × 292 and 750 × 294 px. Both faces still need larger native photos. December 15 update. The 750 px archive pair remains the matched reference. Exclude the 762 × 521 search result for 201201-001, identified as DL580 G2. December 19 update. HP QuickSpecs DA-11595 identify the original 2U SCSI chassis, two-drive cage, 550 W redundant supplies and three-position PCI-X riser. The storage illustration is layout evidence. The existing 750 px front/rear archive pair remains below the native face-width threshold.",
           "evidence_urls": [
             "https://mcbia.com/auction/randy/HP-Proliant-DL560-1.jpg",
             "https://mcbia.com/auction/randy/HP-Proliant-DL560-2.jpg",
-            "https://cdn11.bigcommerce.com/s-2mzfab8ce4/images/stencil/1280x1280/products/532761/539254/201201-001-201201-001__77294.1707324686.jpg?c=1"
+            "https://cdn11.bigcommerce.com/s-2mzfab8ce4/images/stencil/1280x1280/products/532761/539254/201201-001-201201-001__77294.1707324686.jpg?c=1",
+            "https://www.ip4-shop.de/bilder/pdf/dl560g1.pdf#page=28",
+            "https://community.hpe.com/hpeb/attachments/hpeb/itrc-264/135391/1/31068.pdf#page=1"
           ]
         },
         {
           "configuration_id": "cfg-p-0273",
-          "reason": "The Newegg rack-model front is 640 × 480 px. The existing separate tower gallery still falls below the required width. Both faces of a compatible configuration remain unresolved. December 15 update. The 600 × 600 rear listing identifies G4. G4p compatibility is unconfirmed. Both matching G4p faces needed.",
+          "reason": "The Newegg rack-model front is 640 × 480 px. The existing separate tower gallery still falls below the required width. Both faces of a compatible configuration remain unresolved. December 15 update. The 600 × 600 rear listing identifies G4. G4p compatibility is unconfirmed. Both matching G4p faces needed. December 19 update. HPE QuickSpecs identify rack 382188-405 and tower 382187-405 as separate six-bay hot-plug SCSI G4p CTO configurations. The G4p service guide on PDF page 42 documents the hot-plug rear, including the optional redundant bay and PCI Express slots. These documents establish variant and layout. A native photo pair for one of those exact variants is still needed.",
           "evidence_urls": [
             "https://c1.neweggimages.com/ProductImageOriginal/59-105-107-01.jpg",
-            "https://www.serveur-occasion.com/4936-large_default/serveur-hp-proliant-ml350-g4-1-x-xeon-35-rack-5u.jpg"
+            "https://www.serveur-occasion.com/4936-large_default/serveur-hp-proliant-ml350-g4-1-x-xeon-35-rack-5u.jpg",
+            "https://www.hpe.com/psnow/doc/c04284160.pdf#page=17",
+            "https://hg.flagshiptech.com/ebay/HPManuals/ML350%20G4p%20Maintenance%20and%20Service%20Guide.pdf#page=42"
           ]
         },
         {
