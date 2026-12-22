@@ -445,7 +445,7 @@
       "blocking_conditions": [
         {
           "configuration_id": "cfg-p-0164",
-          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 × 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width. December 15 update. The 1600 × 1600 rear shows stacked supplies and the second riser position covered on a 25 SFF unit. The 3840 × 1385 rendition shows 12 LFF bays. Neither establishes the requested 8 SFF pair. December 16 update. ServerOrbit's populated 8 SFF front and oblique dual-PSU rear are each 800 × 800 px. The Express 1080 × 1080 comparison sheet also shows the 8 SFF front, but the rear panel shows one installed PSU and one blank. Neither gallery meets the 1600 px actual-face gate. December 18 update. Cyberpuerta's 703931-001 image is an elevated populated 8 SFF front, 400 × 400 px. The service guide's 8 SFF and rear reference images are 675 px wide. The Gekko gallery still delivers 1600 × 1600 px frames with margins. Obtain larger exact-model photos of both faces. December 19 update. The Ricardo front composite (713 × 750 px) includes a populated eight-SFF view below the bezel-on view. Its separate rear (1000 × 531 px) shows both supplies and both slot banks, with installed add-in cards. Both views are elevated and below the actual-face width minimum. The Newegg 703931-001 original is 640 × 480 px with the security bezel fitted. HPE QuickSpecs identify 653203-B21 as the 8 SFF CTO and document the optional second riser. Both faces still need wider photographs. December 20 update. The larger Ricardo CDN rendition is 1283 × 1350 px for the composite front and 1800 × 956 px for the rear. The lower front view shows all eight installed carriers, but the entire file is too narrow. The elevated rear shows both installed supplies and both slot banks with add-in cards. Its original native resolution is unconfirmed. The alternate eBay rear is 1165 × 502 px. The TI24h exposed eight-SFF view is 1000 × 1000 px including margins. A qualifying front remains missing. December 21 update. The TechHardwareDeals three matched files are 1600 × 1598 px each. The front is strongly oblique and shows a partly empty chassis. A second image faces the side, and the elevated rear has empty PSU positions. The actual chassis faces are narrower than the frame. The Server IT 653203-B21 front is 420 × 487 px. A matched pair of qualifying photos is still needed.",
+          "reason": "Both checked gallery files are 1600 × 1600 px including margins. Each full object spans approximately 1536 px or less, below the 1600 px face-width gate. The service guide establishes layout. Seek larger native front and rear photos. The alternate Serverworlds eBay front and rear photos are each 1280 × 1280 px. The front shows fillers and the rear shows an empty PSU bay. The earlier dual-PSU Gekko gallery remains below the required face width. December 15 update. The 1600 × 1600 rear shows stacked supplies and the second riser position covered on a 25 SFF unit. The 3840 × 1385 rendition shows 12 LFF bays. Neither establishes the requested 8 SFF pair. December 16 update. ServerOrbit's populated 8 SFF front and oblique dual-PSU rear are each 800 × 800 px. The Express 1080 × 1080 comparison sheet also shows the 8 SFF front, but the rear panel shows one installed PSU and one blank. Neither gallery meets the 1600 px actual-face gate. December 18 update. Cyberpuerta's 703931-001 image is an elevated populated 8 SFF front, 400 × 400 px. The service guide's 8 SFF and rear reference images are 675 px wide. The Gekko gallery still delivers 1600 × 1600 px frames with margins. Obtain larger exact-model photos of both faces. December 19 update. The Ricardo front composite (713 × 750 px) includes a populated eight-SFF view below the bezel-on view. Its separate rear (1000 × 531 px) shows both supplies and both slot banks, with installed add-in cards. Both views are elevated and below the actual-face width minimum. The Newegg 703931-001 original is 640 × 480 px with the security bezel fitted. HPE QuickSpecs identify 653203-B21 as the 8 SFF CTO and document the optional second riser. Both faces still need wider photographs. December 20 update. The larger Ricardo CDN rendition is 1283 × 1350 px for the composite front and 1800 × 956 px for the rear. The lower front view shows all eight installed carriers, but the entire file is too narrow. The elevated rear shows both installed supplies and both slot banks with add-in cards. Its original native resolution is unconfirmed. The alternate eBay rear is 1165 × 502 px. The TI24h exposed eight-SFF view is 1000 × 1000 px including margins. A qualifying front remains missing. December 21 update. The TechHardwareDeals three matched files are 1600 × 1598 px each. The front is strongly oblique and shows a partly empty chassis. A second image faces the side, and the elevated rear has empty PSU positions. The actual chassis faces are narrower than the frame. The Server IT 653203-B21 front is 420 × 487 px. A matched pair of qualifying photos is still needed. December 22 update. Servak's original is 1280 × 720 px and shows an elevated, oblique front with all eight carriers. The ManualsLib 560 × 560 px view shows the same eight-bay layout from a more centered angle. Both are below the native face-width minimum. A qualifying front and a verified matching rear showing both supplies and riser banks are still needed.",
           "evidence_urls": [
             "https://media.gekko-computer.de/images/Shop1600px/10009427_1.jpg",
             "https://media.gekko-computer.de/images/Shop1600px/10009427_4.jpg",
@@ -470,18 +470,21 @@
             "https://i.ebayimg.com/images/g/eyMAAeSwgfppU9Ie/s-l1600.webp",
             "https://i.ebayimg.com/images/g/cJgAAeSwu5RpU9Ie/s-l1600.webp",
             "https://i.ebayimg.com/images/g/cBQAAeSwPq9pU9Ie/s-l1600.webp",
-            "https://www.server-it.ru/69530-large_default/server-hp-proliant-dl385p-gen8-653203-b21.jpg"
+            "https://www.server-it.ru/69530-large_default/server-hp-proliant-dl385p-gen8-653203-b21.jpg",
+            "https://servak.com.ua/image/magictoolbox_cache/419267ecd07e32b6189774b5cc1353bf/1/3/1371_product/original/3520760384/HP_ProLiant_DL385p_G8_8_SFF_Servak_2.jpg",
+            "https://static-data2.manualslib.com/product-images/4a3/690460/hp-proliant-dl385p-gen8-server.jpg"
           ]
         },
         {
           "configuration_id": "cfg-p-0168",
-          "reason": "The paired archive photos show the first-generation SCSI front and a compatible dual-PSU rear. The full frames are 750 × 292 and 750 × 294 px. Both faces still need larger native photos. December 15 update. The 750 px archive pair remains the matched reference. Exclude the 762 × 521 search result for 201201-001, identified as DL580 G2. December 19 update. HP QuickSpecs DA-11595 identify the original 2U SCSI chassis, two-drive cage, 550 W redundant supplies and three-position PCI-X riser. The storage illustration is layout evidence. The existing 750 px front/rear archive pair remains below the native face-width threshold.",
+          "reason": "The paired archive photos show the first-generation SCSI front and a compatible dual-PSU rear. The full frames are 750 × 292 and 750 × 294 px. Both faces still need larger native photos. December 15 update. The 750 px archive pair remains the matched reference. Exclude the 762 × 521 search result for 201201-001, identified as DL580 G2. December 19 update. HP QuickSpecs DA-11595 identify the original 2U SCSI chassis, two-drive cage, 550 W redundant supplies and three-position PCI-X riser. The storage illustration is layout evidence. The existing 750 px front/rear archive pair remains below the native face-width threshold. December 22 update. Aqua-Light's 600 × 600 px rear photo is elevated and shows the early rear I/O and two supply positions. The two adjacent gallery URLs returned placeholder images. Keep the prior matched SCSI archive pair for layout and seek higher-resolution photos of both faces.",
           "evidence_urls": [
             "https://mcbia.com/auction/randy/HP-Proliant-DL560-1.jpg",
             "https://mcbia.com/auction/randy/HP-Proliant-DL560-2.jpg",
             "https://cdn11.bigcommerce.com/s-2mzfab8ce4/images/stencil/1280x1280/products/532761/539254/201201-001-201201-001__77294.1707324686.jpg?c=1",
             "https://www.ip4-shop.de/bilder/pdf/dl560g1.pdf#page=28",
-            "https://community.hpe.com/hpeb/attachments/hpeb/itrc-264/135391/1/31068.pdf#page=1"
+            "https://community.hpe.com/hpeb/attachments/hpeb/itrc-264/135391/1/31068.pdf#page=1",
+            "https://item-shopping.c.yimg.jp/i/n/aqua-light_12494-1_1"
           ]
         },
         {
@@ -496,7 +499,7 @@
         },
         {
           "configuration_id": "cfg-r-0008",
-          "reason": "The newer Express Computer Systems originals are 1080 × 1080 px each. The annotated elevated views show the two-SFF front and dual-PSU rear but remain below the native face-width threshold. December 15 update. The 1080 × 1080 elevated view and 800 × 800 annotated rear lack the required width. Seek the two-SFF front and dual-supply rear. December 18 update. The Express open-top 2 SFF photo is 1080 × 1080 px and oblique. HPE QuickSpecs show the populated two-carrier front and dual-PSU rear in elevated annotated photographs embedded at 901 × 283 px and 901 × 356 px respectively. Both faces remain below the native gate.",
+          "reason": "The newer Express Computer Systems originals are 1080 × 1080 px each. The annotated elevated views show the two-SFF front and dual-PSU rear but remain below the native face-width threshold. December 15 update. The 1080 × 1080 elevated view and 800 × 800 annotated rear lack the required width. Seek the two-SFF front and dual-supply rear. December 18 update. The Express open-top 2 SFF photo is 1080 × 1080 px and oblique. HPE QuickSpecs show the populated two-carrier front and dual-PSU rear in elevated annotated photographs embedded at 901 × 283 px and 901 × 356 px respectively. Both faces remain below the native gate. December 22 update. APLTech's annotated front and rear files are 680 × 213 px and 605 × 239 px. They show both SFF drives at left on the front and two PSU positions at left on the rear. Service guide P05957-002 confirms two SFF bays, two 2000 W supplies and two half-height plus two full-height PCIe positions. Both full chassis faces still need qualifying photos.",
           "evidence_urls": [
             "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-fron-diagram.jpg?v=1692822579",
             "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-back-diagram.jpg?v=1692822579",
@@ -504,7 +507,11 @@
             "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-back-diagram_800x.jpg?v=1692822579",
             "https://expresscomputersystems.com/cdn/shop/files/hpe-apollo-sx40-main.jpg?v=1692822579",
             "https://media.bsi.uk.com/pdf/quickspecs/hpe/sx40.pdf#page=1",
-            "https://media.bsi.uk.com/pdf/quickspecs/hpe/sx40.pdf#page=2"
+            "https://media.bsi.uk.com/pdf/quickspecs/hpe/sx40.pdf#page=2",
+            "https://static.apltech.kz/uploads/product-manuals/3796/2398359.jpg",
+            "https://static.apltech.kz/uploads/product-manuals/3796/2398358.jpg",
+            "https://www.manualslib.com/manual/1585395/Hpe-Apollo-Sx40.html?page=10",
+            "https://www.manualslib.com/manual/1585395/Hpe-Apollo-Sx40.html?page=12"
           ]
         },
         {
@@ -521,7 +528,7 @@
         },
         {
           "configuration_id": "cfg-p-0187",
-          "reason": "The 590480-B21 oblique front is 1280 × 1280. The 460 × 400 angled front and prior four-supply rear lack native face width. Both faces needed. December 16 update. The matched ServerWorlds 653746-001 gallery originals are 1280 × 1280 px each, including the blue surround. The rear has two installed power supplies and two empty positions. Both faces remain below the actual-face gate. December 18 update. The Newegg populated front is 640 × 480 px. The elevated eBay rear is 1600 × 1067 px, with the full server under 1260 px wide and all four PSU openings vacant. Both faces still need wider photos and the rear needs installed-PSU detail.",
+          "reason": "The 590480-B21 oblique front is 1280 × 1280. The 460 × 400 angled front and prior four-supply rear lack native face width. Both faces needed. December 16 update. The matched ServerWorlds 653746-001 gallery originals are 1280 × 1280 px each, including the blue surround. The rear has two installed power supplies and two empty positions. Both faces remain below the actual-face gate. December 18 update. The Newegg populated front is 640 × 480 px. The elevated eBay rear is 1600 × 1067 px, with the full server under 1260 px wide and all four PSU openings vacant. Both faces still need wider photos and the rear needs installed-PSU detail. December 22 update. Alphr's original 945 × 709 px oblique front shows the drawer and upper bay layout. Its separate original of the same dimensions shows the opened chassis from above rather than the installed rear. A qualifying front and rear with installed power supplies are still needed.",
           "evidence_urls": [
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/1280x1280/products/58730/106693/DL_585_G7_Frontwhite1__73336.1724256914.jpg?c=2",
             "https://www.itcreations.com/dist/landing/i/dl585g7/carousel/dl585g7-1.png",
@@ -529,7 +536,9 @@
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/45456/61029/DL585_G7_Front__63473.1447794387.jpg?c=2",
             "https://cdn11.bigcommerce.com/s-b18w/images/stencil/original/products/45456/61032/DL585_G7_Back__47607.1447794389.jpg?c=2",
             "https://c1.neweggimages.com/ProductImageOriginal/59-107-137-02.jpg",
-            "https://i.ebayimg.com/images/g/rOwAAOSw5vljNHTv/s-l1600.jpg"
+            "https://i.ebayimg.com/images/g/rOwAAOSw5vljNHTv/s-l1600.jpg",
+            "https://www.alphr.com/wp-content/uploads/2014/11/it_photo_157825.jpg",
+            "https://www.alphr.com/wp-content/uploads/2014/11/it_photo_157834.jpg"
           ]
         },
         {
@@ -543,39 +552,48 @@
         },
         {
           "configuration_id": "cfg-p-0037",
-          "reason": "The 600332-B21 horizontal blade and oblique midplane views are each 1000 × 1000. Need wider blade faces with visible connector orientation. December 16 update. The additional oblique front and side/top gallery images for 600332-B21 are 1000 × 1000 px. The side/top view is useful for orientation only. No additional full midplane elevation qualifies.",
+          "reason": "The 600332-B21 horizontal blade and oblique midplane views are each 1000 × 1000. Need wider blade faces with visible connector orientation. December 16 update. The additional oblique front and side/top gallery images for 600332-B21 are 1000 × 1000 px. The side/top view is useful for orientation only. No additional full midplane elevation qualifies. December 22 update. The 1WorldSync 640 × 480 px vertical front shows two carriers and the release lever. The ITInStock 1600 × 1254 px shell photo and 1600 × 1226 px loose-board photo are oblique. Neither shows the assembled midplane-facing elevation. The HPE user guide identifies the front bays and controls. Both assembled faces still need qualifying photos.",
           "evidence_urls": [
             "https://i.ebayimg.com/images/g/rjUAAOSwS7BexBN6/s-l1600.webp",
             "https://i.ebayimg.com/images/g/QIoAAOSwiGBexBN7/s-l1600.webp",
             "https://support.hpe.com/hpesc/public/api/document/c04123319",
             "https://i.ebayimg.com/images/g/9ysAAOSwopNexBN6/s-l1600.webp",
             "https://i.ebayimg.com/images/g/4vsAAOSw58ZexBN6/s-l1600.webp",
-            "https://i.ebayimg.com/images/g/8hsAAOSwp49exBN7/s-l1600.webp"
+            "https://i.ebayimg.com/images/g/8hsAAOSwp49exBN7/s-l1600.webp",
+            "https://cdn.cs.1worldsync.com/e1/f1/e1f1f86c-90ef-41dd-8e86-dae527493bd0.jpg",
+            "https://files.ekmcdn.com/itinstock/images/hp-proliant-bl620c-g7-blade-server-chassis-hdd-backplane-only-%283%29-40921-p.jpg?v=0e1c1353-59d1-4aa2-9e09-e6876ca6051d",
+            "https://files.ekmcdn.com/itinstock/images/hp-proliant-bl620c-g7-blade-server-motherboard-system-board-610096-001-%284%29-69655-p.jpg?v=0e1c1353-59d1-4aa2-9e09-e6876ca6051d",
+            "https://content.etilize.com/User-Manual/1022987703.pdf#page=7"
           ]
         },
         {
           "configuration_id": "cfg-p-0344",
-          "reason": "The loaded z6000 node I/O photo is 1600 × 649 including margins. Need both faces with the same node count and shared power hardware.",
+          "reason": "The loaded z6000 node I/O photo is 1600 × 649 including margins. Need both faces with the same node count and shared power hardware. December 22 update. iThome documents two full-width SL165z G7 nodes in one z6000 chassis, with shared 1200 W supplies and internally mounted drives. Its 960 × 420 px oblique front shows both I/O panels. Its 600 × 420 px rear close-up shows the dual supply arrangement, with one pulled out, but omits the full rear. Use the two-node chassis as the reference configuration. Both full faces still need qualifying photos.",
           "evidence_urls": [
             "https://i.ebayimg.com/images/g/JIEAAOSwfcVULVVC/s-l1600.webp",
-            "https://support.hpe.com/hpesc/public/api/document/c04284493"
+            "https://support.hpe.com/hpesc/public/api/document/c04284493",
+            "https://www.ithome.com.tw/sites/default/files/483-%E5%B0%81%E9%9D%A2%E6%95%85%E4%BA%8B-%E7%B6%B2%E9%A0%815-960.png",
+            "https://www.ithome.com.tw/sites/default/files/images/483-%E5%B0%81%E9%9D%A2%E6%95%85%E4%BA%8B-%E7%B6%B2%E9%A0%815-P32-600-5%281%29.png",
+            "https://www.ithome.com.tw/review/92903"
           ]
         },
         {
           "configuration_id": "cfg-p-0305",
-          "reason": "The 1013 px QuickSpecs illustration lacks face detail. Search results show enclosure hardware. Need both cartridge faces including the midplane interface.",
+          "reason": "The 1013 px QuickSpecs illustration lacks face detail. Search results show enclosure hardware. Need both cartridge faces including the midplane interface. December 22 update. HP's CERN-hosted slide has a 437 × 637 px embedded photo showing the vertical cartridge at a front/side angle. It confirms the m350 identification and visible front handle but leaves the midplane-facing interface out of view. Both cartridge faces still need qualifying references.",
           "evidence_urls": [
-            "https://support.hpe.com/hpesc/public/api/document/c04384060"
+            "https://support.hpe.com/hpesc/public/api/document/c04384060",
+            "https://indico.cern.ch/event/369153/contributions/1788399/attachments/734529/1007735/GridPP.pdf#page=22"
           ]
         },
         {
           "configuration_id": "cfg-p-0370",
-          "reason": "The 623 × 483 QuickSpecs illustration and 640 × 480 product image lack node face detail. Need both node faces. Exclude generic tray diagrams. December 20 update. Two additional Karma Group images are 320 × 240 px each. One is an elevated front three-quarter view and the other is nearly centered but elevated. Both show twin stacked carrier groups with the midplane end out of view. Neither adds qualifying front detail or a rear view. Seek a native pair of the exact node, including the midplane interface.",
+          "reason": "The 623 × 483 QuickSpecs illustration and 640 × 480 product image lack node face detail. Need both node faces. Exclude generic tray diagrams. December 20 update. Two additional Karma Group images are 320 × 240 px each. One is an elevated front three-quarter view and the other is nearly centered but elevated. Both show twin stacked carrier groups with the midplane end out of view. Neither adds qualifying front detail or a rear view. Seek a native pair of the exact node, including the midplane interface. December 22 update. The 985 × 595 px reseller montage shows the detached 868123-001 board in component close-ups and packaging photos. It gives connector leads but cannot establish the installed position or orientation on the node. Both full node faces, including the assembled midplane-facing end, still need qualifying photos.",
           "evidence_urls": [
             "https://support.hpe.com/hpesc/public/api/document/c05211228",
             "https://www.karma-group.ru/upload/iblock/485/HPE-PROLIANT-XL260A-GEN9.webp",
             "https://www.karma-group.ru/upload/iblock/eca/c05279296.webp",
-            "https://www.karma-group.ru/upload/iblock/8f3/c05279328.webp"
+            "https://www.karma-group.ru/upload/iblock/8f3/c05279328.webp",
+            "https://cdn11.bigcommerce.com/s-z0ad2ueor1/images/stencil/original/products/19034/23499/868123-001__91815.1710788382.jpg?c=1"
           ]
         }
       ],
